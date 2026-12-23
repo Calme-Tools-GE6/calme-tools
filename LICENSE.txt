@@ -1,0 +1,32 @@
+製作者　カルム（新規作成部分）
+連絡先　X @calme_ge6　https://x.com/calme_ge6
+配布版　2026-12-13
+
+【免責事項】
+ツールと付属資料は無保証です。ご自身の責任でご利用ください。導入、使用、使用不能、復元、改変、再配布に伴うデータの消失や機器の故障など、あらゆる損害について、製作者・配布者は法令で認められる範囲で一切の責任を負いません。
+
+以下の MIT License はカルムが新規作成し、権利を有する部分に適用します。
+第三者の著作物やその派生部分には各配布元の条件が適用されます。
+別途入手する OS・ドライバ・データの権利は各権利者に帰属します。
+
+MIT License
+
+Copyright (c) 2026 カルム
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

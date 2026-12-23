@@ -1,0 +1,57 @@
+# カルムのツール置き場
+
+**日本語** · [English](README.en.md) · [配布サイト](https://calme-tools.twinklingoriole4.chatgpt.site/) · [バグ報告・ご意見（公開掲示板）](https://calme-tools.twinklingoriole4.chatgpt.site/feedback)
+
+使いたいツールの行からZIPを選んでください。ツール名を押すと、必要な機器や導入手順、動作確認の範囲を確認できます。作業前にデータのバックアップを取ってください。
+
+## Windows
+
+| ツール・使い方 | 用途・動作条件・注意点 | ZIP |
+|---|---|---|
+| [Local Web Transfer 1.0](https://calme-tools.twinklingoriole4.chatgpt.site/local-web-transfer) | Windows＋.NET Framework 4.8以降から、同じIPv4サブネットの古いPCやスマホのブラウザーへ。認証・暗号化がないので信頼できるLAN限定。 | [LocalWebTransfer-v1.0.zip](LocalWebTransfer-v1.0.zip?raw=1) |
+| [KeyPort 2.1.0 x64](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | プレビュー版。純正ソフトが使えないキーボードのメールキーなどを再割り当て。共通版は .NET Framework 4.x Full が必要。 | [KeyPort-2.1.0-preview-win-x64.zip](KeyPort-2.1.0-preview-win-x64.zip?raw=1) |
+| [KeyPort 2.1.0 x86](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | プレビュー版。32ビットWindows用。XP Professional SP3で動作確認。 | [KeyPort-2.1.0-preview-win-x86.zip](KeyPort-2.1.0-preview-win-x86.zip?raw=1) |
+| [KeyPort 2000 x86](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | Windows 2000専用プレビュー版。機能限定、全キーボード共通。.NET不要。 | [KeyPort-2000-preview-x86.zip](KeyPort-2000-preview-x86.zip?raw=1) |
+| [KeyPort 2.0.0 x64](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | 旧版。更新前に keys.xml をバックアップ。 | [KeyPort-2.0.0-win-x64.zip](KeyPort-2.0.0-win-x64.zip?raw=1) |
+| [Codex Model Switcher 0.4.2](https://calme-tools.twinklingoriole4.chatgpt.site/switcher) | Windows 11 x64のCodexでOpenAIとLM Studioを切り替え。会話の送信先を確認し、モデル設定はPCの性能に合わせてください。 | [CodexModelSwitcher-0.4.2-windows-x64.zip](CodexModelSwitcher-0.4.2-windows-x64.zip?raw=1) |
+| [XPBench 1.3.1](https://calme-tools.twinklingoriole4.chatgpt.site/xpbench) | 開発版。Windows 11からXP SP3 32ビットの機器やドライバを調査。隔離LANまたはシリアル接続で使用。 | [XPBench-1.3.1-windows.zip](XPBench-1.3.1-windows.zip?raw=1) |
+| [XPBench 1.2.0](https://calme-tools.twinklingoriole4.chatgpt.site/xpbench) | 従来版も開発中。[1.2.0の手引き](https://calme-tools.twinklingoriole4.chatgpt.site/xpbench-guide) | [XPBench-1.2.0-windows.zip](XPBench-1.2.0-windows.zip?raw=1) |
+
+## PC-98・フロッピーディスク
+
+| ツール・使い方 | 用途・動作条件・注意点 | ZIP |
+|---|---|---|
+| [Disk Converter / FI98](https://calme-tools.twinklingoriole4.chatgpt.site/disk-converter) | WindowsでD88・FDIをIMGに変換。PC-98の内蔵FDDへの書き戻しは対象FDを初期化します。通常2HDで読み戻しエラーの記録あり。 | [PC98-Tools.zip](PC98-Tools.zip?raw=1) |
+| [Format2HD GUI](https://calme-tools.twinklingoriole4.chatgpt.site/format2hd) | Windows x86/x64と対応FDD用。D88・FDIは事前にIMGに変換。RAWでもファイル指定時は書き込むので注意。 | [Format2HD-GUI-20261213.zip](Format2HD-GUI-20261213.zip?raw=1) |
+| [PC98-Transfer / X95](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) | 98Bridge非公式拡張版のシリアル転送部分。Windows 11からPC-98のDOS・Windows 95へ直結。通常は Allow Win EXE をオフに。 | [98Bridge-Serial-Addons-20261223.zip](98Bridge-Serial-Addons-20261223.zip?raw=1) |
+| [Xa7e Windows](https://calme-tools.twinklingoriole4.chatgpt.site/xa7e-windows) | PC-9821 Xa7eでWindows 3.1 / 95導入後に画面やLANを設定。 | [PC98-Windows-Config-20261213.zip](PC98-Windows-Config-20261213.zip?raw=1) |
+| [PCIPROBE / PCIREP](https://calme-tools.twinklingoriole4.chatgpt.site/pci-probe) | DOSでPCI IDを調べ、USBカードの種類を確認。 | [PC98-Diagnostics-20261213.zip](PC98-Diagnostics-20261213.zip?raw=1) |
+| [USB98 VIA VT6212L](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via) | 開発版。Xa7e＋NEC MS-DOS 6.20でUSBメモリやデータCDを読み取り。 | [USB98-Xa7e-DOS62-20261213.zip](USB98-Xa7e-DOS62-20261213.zip?raw=1) |
+| [USB98 NEC OHCI](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci) | 実験版。NEC MS-DOS 6.2、PCI ID 1033:0035向け。実機動作未確認。 | [USB98-OHCI-preview.zip](USB98-OHCI-preview.zip?raw=1) |
+
+## 車両診断ソフトの設定
+
+| ツール・使い方 | 用途・動作条件・注意点 | ZIP |
+|---|---|---|
+| [MVCI-HC](https://calme-tools.twinklingoriole4.chatgpt.site/mvci) | Windows 10 / 11 x64で旧Honda HDS PC 2.018.013.USEのJ2534接続先を設定。HDS本体と機器付属メディアは別途必要。 | [MVCI-HC-HDS218-Win10-11-x64-Public.zip](MVCI-HC-HDS218-Win10-11-x64-Public.zip?raw=1) |
+
+## ZIPの照合
+
+展開前に [SHA256SUMS.txt](SHA256SUMS.txt) の同名ファイルの値と照合してください。[ブラウザーで照合](https://calme-tools.twinklingoriole4.chatgpt.site/guide#check)するか、PowerShellで次のように確認できます。
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\PC98-Tools.zip
+```
+
+## 製作者・利用条件
+
+カルム · [@calme_ge6](https://x.com/calme_ge6)。掲示板への投稿は公開されます。製作者による閲覧・返信は保証しません。
+
+[MITライセンス](LICENSE.txt)はカルムが権利を持つ新規作成部分に限ります。第三者のソフトと派生部分には各配布元の条件が適用されます。各ZIPの同梱文書と[原作者・改造範囲・再配布条件](https://calme-tools.twinklingoriole4.chatgpt.site/guide#origins)をご確認ください。
+
+- NullMagic2氏の98Bridgeをカルムが非公式に拡張し、転送GUIとX95を追加しました。DOS用AGENTと通信処理はyarufu氏の別プロジェクトPC98Bridgeに由来します。FIAGENTもPC98Bridgeがベースです。
+- Format2HDはsava氏の原作で、カルムがGUIと起動スクリプトを追加しました。NEC OHCI実験版はリウ氏のUSBMSDの改造版です。VIA版にはJohn H. McCoy氏原作、Jason Hood氏改良のSHSUCDXを同梱しています。
+
+This product includes software developed by the University of California, Berkeley and its contributors.
+
+ツールと付属資料は無保証です。ご自身の責任でご利用ください。導入、使用、使用不能、復元、改変、再配布に伴うデータの消失や機器の故障など、あらゆる損害について、製作者・配布者は法令で認められる範囲で一切の責任を負いません。

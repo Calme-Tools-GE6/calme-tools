@@ -1,0 +1,57 @@
+# Calme Tools
+
+[日本語](README.md) · **English** · [Distribution site](https://calme-tools.twinklingoriole4.chatgpt.site/) · [Public feedback board](https://calme-tools.twinklingoriole4.chatgpt.site/feedback)
+
+Choose a ZIP below. The tool names link to setup instructions and test notes in Japanese. Most tools and bundled documents use Japanese. Check the required hardware and back up your data before use.
+
+## Windows
+
+| Tool and instructions | Requirements and notes | ZIP |
+|---|---|---|
+| [Local Web Transfer 1.0](https://calme-tools.twinklingoriole4.chatgpt.site/local-web-transfer) | Send a file from Windows with .NET Framework 4.8+ to a browser on an old PC, phone or tablet on the same IPv4 subnet. Use a trusted LAN only. HTTP has no login or encryption. | [LocalWebTransfer-v1.0.zip](LocalWebTransfer-v1.0.zip?raw=1) |
+| [KeyPort 2.1.0 x64](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | Preview. Reassign hotkeys such as Mail when the original keyboard software is unavailable. Both standard builds require .NET Framework 4.x Full. | [KeyPort-2.1.0-preview-win-x64.zip](KeyPort-2.1.0-preview-win-x64.zip?raw=1) |
+| [KeyPort 2.1.0 x86](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | Preview for 32-bit Windows. Tested on XP Professional SP3. | [KeyPort-2.1.0-preview-win-x86.zip](KeyPort-2.1.0-preview-win-x86.zip?raw=1) |
+| [KeyPort 2000 x86](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | Limited preview for Windows 2000. One mapping for all keyboards. No .NET required. | [KeyPort-2000-preview-x86.zip](KeyPort-2000-preview-x86.zip?raw=1) |
+| [KeyPort 2.0.0 x64](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | Previous version. Back up keys.xml before upgrading. | [KeyPort-2.0.0-win-x64.zip](KeyPort-2.0.0-win-x64.zip?raw=1) |
+| [Codex Model Switcher 0.4.2](https://calme-tools.twinklingoriole4.chatgpt.site/switcher) | Switch between OpenAI and LM Studio in Codex on Windows 11 x64. Check where conversation data will go and tune local model settings to your hardware. | [CodexModelSwitcher-0.4.2-windows-x64.zip](CodexModelSwitcher-0.4.2-windows-x64.zip?raw=1) |
+| [XPBench 1.3.1](https://calme-tools.twinklingoriole4.chatgpt.site/xpbench) | Development build. Inspect hardware and drivers on 32-bit XP SP3 from Windows 11 over an isolated LAN or a serial link. | [XPBench-1.3.1-windows.zip](XPBench-1.3.1-windows.zip?raw=1) |
+| [XPBench 1.2.0](https://calme-tools.twinklingoriole4.chatgpt.site/xpbench) | Earlier development build. [1.2.0 manual in Japanese](https://calme-tools.twinklingoriole4.chatgpt.site/xpbench-guide) | [XPBench-1.2.0-windows.zip](XPBench-1.2.0-windows.zip?raw=1) |
+
+## NEC PC-98 and floppy disks
+
+| Tool and instructions | Requirements and notes | ZIP |
+|---|---|---|
+| [Disk Converter / FI98](https://calme-tools.twinklingoriole4.chatgpt.site/disk-converter) | Convert D88/FDI to IMG on Windows. Writing with a PC-98 internal drive erases the target. Standard 2HD readback errors occurred in testing. | [PC98-Tools.zip](PC98-Tools.zip?raw=1) |
+| [Format2HD GUI](https://calme-tools.twinklingoriole4.chatgpt.site/format2hd) | Requires a compatible floppy drive on Windows x86/x64. Convert D88/FDI to IMG first. Even RAW mode writes the selected file. | [Format2HD-GUI-20261213.zip](Format2HD-GUI-20261213.zip?raw=1) |
+| [PC98-Transfer / X95](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) | Serial transfer kit from an unofficial 98Bridge extension. Connect Windows 11 directly to a trusted DOS or Windows 95 PC-98 via RS-232C. Leave Allow Win EXE off for transfers. | [98Bridge-Serial-Addons-20261223.zip](98Bridge-Serial-Addons-20261223.zip?raw=1) |
+| [Xa7e Windows](https://calme-tools.twinklingoriole4.chatgpt.site/xa7e-windows) | Configure display and networking after installing Windows 3.1 or 95 on a PC-9821 Xa7e. | [PC98-Windows-Config-20261213.zip](PC98-Windows-Config-20261213.zip?raw=1) |
+| [PCIPROBE / PCIREP](https://calme-tools.twinklingoriole4.chatgpt.site/pci-probe) | Check PCI IDs under DOS to identify the USB controller before choosing a driver. | [PC98-Diagnostics-20261213.zip](PC98-Diagnostics-20261213.zip?raw=1) |
+| [USB98 VIA VT6212L](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via) | Development driver for Xa7e with NEC MS-DOS 6.20. Read-only USB storage and data CDs. | [USB98-Xa7e-DOS62-20261213.zip](USB98-Xa7e-DOS62-20261213.zip?raw=1) |
+| [USB98 NEC OHCI](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci) | Experimental read-only driver for NEC MS-DOS 6.2 and PCI ID 1033:0035. Untested on physical hardware. | [USB98-OHCI-preview.zip](USB98-OHCI-preview.zip?raw=1) |
+
+## Diagnostic software setup
+
+| Tool and instructions | Requirements and notes | ZIP |
+|---|---|---|
+| [MVCI-HC](https://calme-tools.twinklingoriole4.chatgpt.site/mvci) | Set up J2534 for legacy Honda HDS PC 2.018.013.USE on Windows 10/11 x64. Requires your own HDS installation and device media. | [MVCI-HC-HDS218-Win10-11-x64-Public.zip](MVCI-HC-HDS218-Win10-11-x64-Public.zip?raw=1) |
+
+## Verify your download
+
+Compare the SHA-256 of the ZIP with [SHA256SUMS.txt](SHA256SUMS.txt) before extracting it. You can also [verify the file in your browser](https://calme-tools.twinklingoriole4.chatgpt.site/guide#check). For example, in PowerShell:
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\PC98-Tools.zip
+```
+
+## Credits and terms
+
+Calme (カルム) · [@calme_ge6](https://x.com/calme_ge6). Feedback is public. Reading or replying to a report is not guaranteed.
+
+The [MIT license](LICENSE.txt) covers Calme’s own contributions only. Third-party components and derivative works retain their respective terms. See the notices in each ZIP and the [credits and redistribution guide](https://calme-tools.twinklingoriole4.chatgpt.site/guide#origins).
+
+- Calme’s unofficial extension of NullMagic2’s 98Bridge adds a transfer GUI and X95. The DOS agent and serial routines derive from yarufu’s separate PC98Bridge project. FIAGENT also builds on PC98Bridge.
+- Format2HD is by sava. Calme added the GUI and launcher. The NEC OHCI experiment adapts USBMSD by リウ. The VIA kit includes SHSUCDX by John H. McCoy with enhancements by Jason Hood.
+
+This product includes software developed by the University of California, Berkeley and its contributors.
+
+All tools and documentation are provided without warranty. Use them at your own risk. To the fullest extent permitted by law, the authors and distributors accept no liability for any damage, including data loss or hardware failure, arising from installation, use, inability to use, restoration, modification or redistribution.
