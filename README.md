@@ -21,9 +21,12 @@
 
 | ツール・使い方 | 用途・動作条件・注意点 | ZIP |
 |---|---|---|
+| [PC-98 DOS Pack 2026-12-24](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) | Xa7e向け。転送・メモリ節約・USB98・PCI診断を新規フォルダーへ展開しSTART-HERE.mdを参照。 | [PC98-DOS-Pack-20261224.zip](PC98-DOS-Pack-20261224.zip?raw=1) |
+| [DOS Memory Kit](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) | Xa7eのNEC版MS-DOS 6.20専用。次の1回だけ軽量起動。起動設定を退避し、LAN用設定と併用しないでください。 | [PC98-DOS-Memory-20261224.zip](PC98-DOS-Memory-20261224.zip?raw=1) |
+| [DOOM98 0.2 alpha](https://calme-tools.twinklingoriole4.chatgpt.site/doom98) | PC-9821向け非公式移植。実DOS、PEGC、XMS、別途シェアウェア版1.9のDOOM1.WADが必要。ソース同梱。 | [DOOM98-0.2-PC9821.zip](DOOM98-0.2-PC9821.zip?raw=1) |
 | [Disk Converter / FI98](https://calme-tools.twinklingoriole4.chatgpt.site/disk-converter) | WindowsでD88・FDIをIMGに変換。PC-98の内蔵FDDへの書き戻しは対象FDを初期化します。通常2HDで読み戻しエラーの記録あり。 | [PC98-Tools.zip](PC98-Tools.zip?raw=1) |
 | [Format2HD GUI](https://calme-tools.twinklingoriole4.chatgpt.site/format2hd) | Windows x86/x64と対応FDD用。D88・FDIは事前にIMGに変換。RAWでもファイル指定時は書き込むので注意。 | [Format2HD-GUI-20261213.zip](Format2HD-GUI-20261213.zip?raw=1) |
-| [PC98-Transfer / X95](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) | 98Bridge非公式拡張版のシリアル転送部分。Windows 11からPC-98のDOS・Windows 95へ直結。通常は Allow Win EXE をオフに。 | [98Bridge-Serial-Addons-20261223.zip](98Bridge-Serial-Addons-20261223.zip?raw=1) |
+| [PC98-Transfer / X95](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) | 98Bridge非公式拡張版のシリアル転送部分。Windows 11からPC-98のDOS・Windows 95へ直結。LAN試験版もシリアル接続必須。通常は Allow Win EXE をオフに。 | [98Bridge-Serial-Addons-20261224.zip](98Bridge-Serial-Addons-20261224.zip?raw=1) |
 | [Xa7e Windows](https://calme-tools.twinklingoriole4.chatgpt.site/xa7e-windows) | PC-9821 Xa7eでWindows 3.1 / 95導入後に画面やLANを設定。 | [PC98-Windows-Config-20261213.zip](PC98-Windows-Config-20261213.zip?raw=1) |
 | [PCIPROBE / PCIREP](https://calme-tools.twinklingoriole4.chatgpt.site/pci-probe) | DOSでPCI IDを調べ、USBカードの種類を確認。 | [PC98-Diagnostics-20261213.zip](PC98-Diagnostics-20261213.zip?raw=1) |
 | [USB98 VIA VT6212L](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via) | 開発版。Xa7e＋NEC MS-DOS 6.20でUSBメモリやデータCDを読み取り。 | [USB98-Xa7e-DOS62-20261213.zip](USB98-Xa7e-DOS62-20261213.zip?raw=1) |
@@ -46,6 +49,8 @@ Get-FileHash -Algorithm SHA256 .\PC98-Tools.zip
 ## 製作者・利用条件
 
 カルム · [@calme_ge6](https://x.com/calme_ge6)。掲示板への投稿は公開されます。製作者による閲覧・返信は保証しません。
+
+DOOM98はid Softwareのlinuxdoom-1.10をカルムが移植しました。エンジンはGPL v2（COPYING.TXT）、DOS/32AはLICENSE.D32に従います。This product uses DOS/32 Advanced DOS Extender technology.
 
 [MITライセンス](LICENSE.txt)はカルムが権利を持つ新規作成部分に限ります。第三者のソフトと派生部分には各配布元の条件が適用されます。各ZIPの同梱文書と[原作者・改造範囲・再配布条件](https://calme-tools.twinklingoriole4.chatgpt.site/guide#origins)をご確認ください。
 

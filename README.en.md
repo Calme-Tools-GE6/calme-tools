@@ -21,9 +21,12 @@ Choose a ZIP below. The tool names link to setup instructions and test notes in 
 
 | Tool and instructions | Requirements and notes | ZIP |
 |---|---|---|
+| [PC-98 DOS Pack 2026-12-24](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) | Xa7e transfer, memory, USB98 and PCI tools. Extract into a new folder and read START-HERE.md. | [PC98-DOS-Pack-20261224.zip](PC98-DOS-Pack-20261224.zip?raw=1) |
+| [DOS Memory Kit](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) | One-time minimal boot on Xa7e with NEC MS-DOS 6.20. Back up boot files first. Do not combine with LAN settings. | [PC98-DOS-Memory-20261224.zip](PC98-DOS-Memory-20261224.zip?raw=1) |
+| [DOOM98 0.2 alpha](https://calme-tools.twinklingoriole4.chatgpt.site/doom98) | Unofficial PC-9821 port. Requires real DOS, PEGC, XMS and your own shareware v1.9 DOOM1.WAD. Includes source. | [DOOM98-0.2-PC9821.zip](DOOM98-0.2-PC9821.zip?raw=1) |
 | [Disk Converter / FI98](https://calme-tools.twinklingoriole4.chatgpt.site/disk-converter) | Convert D88/FDI to IMG on Windows. Writing with a PC-98 internal drive erases the target. Standard 2HD readback errors occurred in testing. | [PC98-Tools.zip](PC98-Tools.zip?raw=1) |
 | [Format2HD GUI](https://calme-tools.twinklingoriole4.chatgpt.site/format2hd) | Requires a compatible floppy drive on Windows x86/x64. Convert D88/FDI to IMG first. Even RAW mode writes the selected file. | [Format2HD-GUI-20261213.zip](Format2HD-GUI-20261213.zip?raw=1) |
-| [PC98-Transfer / X95](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) | Serial transfer kit from an unofficial 98Bridge extension. Connect Windows 11 directly to a trusted DOS or Windows 95 PC-98 via RS-232C. Leave Allow Win EXE off for transfers. | [98Bridge-Serial-Addons-20261223.zip](98Bridge-Serial-Addons-20261223.zip?raw=1) |
+| [PC98-Transfer / X95](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) | Serial transfer kit from an unofficial 98Bridge extension. Connect Windows 11 directly to a trusted DOS or Windows 95 PC-98 via RS-232C. The experimental LAN mode still requires serial. Leave Allow Win EXE off for transfers. | [98Bridge-Serial-Addons-20261224.zip](98Bridge-Serial-Addons-20261224.zip?raw=1) |
 | [Xa7e Windows](https://calme-tools.twinklingoriole4.chatgpt.site/xa7e-windows) | Configure display and networking after installing Windows 3.1 or 95 on a PC-9821 Xa7e. | [PC98-Windows-Config-20261213.zip](PC98-Windows-Config-20261213.zip?raw=1) |
 | [PCIPROBE / PCIREP](https://calme-tools.twinklingoriole4.chatgpt.site/pci-probe) | Check PCI IDs under DOS to identify the USB controller before choosing a driver. | [PC98-Diagnostics-20261213.zip](PC98-Diagnostics-20261213.zip?raw=1) |
 | [USB98 VIA VT6212L](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via) | Development driver for Xa7e with NEC MS-DOS 6.20. Read-only USB storage and data CDs. | [USB98-Xa7e-DOS62-20261213.zip](USB98-Xa7e-DOS62-20261213.zip?raw=1) |
@@ -46,6 +49,8 @@ Get-FileHash -Algorithm SHA256 .\PC98-Tools.zip
 ## Credits and terms
 
 Calme (カルム) · [@calme_ge6](https://x.com/calme_ge6). Feedback is public. Reading or replying to a report is not guaranteed.
+
+Calme ported id Software’s linuxdoom-1.10 to the PC-9821. The DOOM98 engine is covered by GPL v2 (COPYING.TXT). See LICENSE.D32 for DOS/32A. This product uses DOS/32 Advanced DOS Extender technology.
 
 The [MIT license](LICENSE.txt) covers Calme’s own contributions only. Third-party components and derivative works retain their respective terms. See the notices in each ZIP and the [credits and redistribution guide](https://calme-tools.twinklingoriole4.chatgpt.site/guide#origins).
 
