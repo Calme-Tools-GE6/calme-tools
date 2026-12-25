@@ -41,7 +41,9 @@
 
 ## USB98の開発・実機テストにご協力ください
 
-VIA VT6212L以外のボードでドライバを開発・検証し、配布用ZIPにまとめてくださる方を募集しています。[UHCI向け](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via#contribute)・[OHCI向け](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci#contribute)の募集内容をご覧ください。ドライバ、ソースか差分、導入・復旧手順、機種・PCI ID・試験結果、原作者表記と再配布条件を添え、[公開掲示板](https://calme-tools.twinklingoriole4.chatgpt.site/feedback)で公開先URLをお知らせください。個人情報や再配布できないファイルは含めないでください。動作しなかった場合の報告も歓迎します。確認・返信・掲載は保証しません。
+GitHub Issuesで[動作報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-report.md)と[改造版の提供](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-port.md)を受け付けています。公開掲示板も引き続き利用できます。
+
+VIA VT6212L以外のボードでドライバを開発・検証し、配布用ZIPにまとめてくださる方を募集しています。[UHCI向け](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via#contribute)・[OHCI向け](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci#contribute)の募集内容をご覧ください。ドライバ、ソースか差分、導入・復旧手順、機種・PCI ID・試験結果、原作者表記と再配布条件を添え、Issueまたは[公開掲示板](https://calme-tools.twinklingoriole4.chatgpt.site/feedback)で公開先URLをお知らせください。個人情報や再配布できないファイルは含めないでください。動作しなかった場合の報告も歓迎します。確認・返信・掲載は保証しません。
 
 ## ZIPの照合
 

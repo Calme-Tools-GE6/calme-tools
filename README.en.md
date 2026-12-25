@@ -43,7 +43,7 @@ Choose a ZIP below. The tool names link to setup instructions and test notes in 
 
 We welcome PC-98 driver packages for USB controllers **other than VIA VT6212L**. See the [UHCI](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via#contribute) and [OHCI](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci#contribute) calls for contributors. Test on real hardware and share a ZIP with the driver, source or patch, build and recovery steps, credits and redistribution terms. Include the PC model, DOS version, board, chip, PCI ID, devices tested and known issues. Omit personal data and files you cannot redistribute.
 
-Post a public download URL and a summary on the [public board](https://calme-tools.twinklingoriole4.chatgpt.site/feedback). Reports of unsuccessful tests are also welcome. Review, replies and inclusion are not guaranteed.
+Use GitHub Issues to [report hardware results](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-report.md) or [contribute a modified driver](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-port.md). Alternatively, post a public download URL and a summary on the [public board](https://calme-tools.twinklingoriole4.chatgpt.site/feedback). Reports of unsuccessful tests are also welcome. Review, replies and inclusion are not guaranteed.
 
 ## Verify your download
 
