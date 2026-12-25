@@ -23,7 +23,8 @@ Choose a ZIP below. The tool names link to setup instructions and test notes in 
 |---|---|---|
 | [PC-98 DOS Pack 2026-12-24](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) | Xa7e transfer, memory, USB98 and PCI tools. Extract into a new folder and read START-HERE.md. | [PC98-DOS-Pack-20261224.zip](PC98-DOS-Pack-20261224.zip?raw=1) |
 | [DOS Memory Kit](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) | One-time minimal boot on Xa7e with NEC MS-DOS 6.20. Back up boot files first. Do not combine with LAN settings. | [PC98-DOS-Memory-20261224.zip](PC98-DOS-Memory-20261224.zip?raw=1) |
-| [DOOM98 0.2 alpha](https://calme-tools.twinklingoriole4.chatgpt.site/doom98) | Unofficial PC-9821 port. Requires real DOS, PEGC, XMS and your own shareware v1.9 DOOM1.WAD. Includes source. | [DOOM98-0.2-PC9821.zip](DOOM98-0.2-PC9821.zip?raw=1) |
+| [DOOM98 0.3 alpha](https://calme-tools.twinklingoriole4.chatgpt.site/doom98) | PC-9821 real DOS, PEGC and XMS. IWAD picker and FM MIDI playback. Bring your own supported IWAD. 77 maps initialized in DOSBox-X. Commercial data and physical hardware remain untested. | [DOOM98-0.3-PC9821.zip](DOOM98-0.3-PC9821.zip?raw=1) |
+| [DOOM98 0.2 alpha（旧版 / previous）](https://calme-tools.twinklingoriole4.chatgpt.site/doom98) | Unofficial PC-9821 port. Requires real DOS, PEGC, XMS and your own shareware v1.9 DOOM1.WAD. Includes source. | [DOOM98-0.2-PC9821.zip](DOOM98-0.2-PC9821.zip?raw=1) |
 | [Disk Converter / FI98](https://calme-tools.twinklingoriole4.chatgpt.site/disk-converter) | Convert D88/FDI to IMG on Windows. Writing with a PC-98 internal drive erases the target. Standard 2HD readback errors occurred in testing. | [PC98-Tools.zip](PC98-Tools.zip?raw=1) |
 | [Format2HD GUI](https://calme-tools.twinklingoriole4.chatgpt.site/format2hd) | Requires a compatible floppy drive on Windows x86/x64. Convert D88/FDI to IMG first. Even RAW mode writes the selected file. | [Format2HD-GUI-20261213.zip](Format2HD-GUI-20261213.zip?raw=1) |
 | [PC98-Transfer / X95](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) | Serial transfer kit from an unofficial 98Bridge extension. Connect Windows 11 directly to a trusted DOS or Windows 95 PC-98 via RS-232C. The experimental LAN mode still requires serial. Leave Allow Win EXE off for transfers. | [98Bridge-Serial-Addons-20261224.zip](98Bridge-Serial-Addons-20261224.zip?raw=1) |
@@ -37,6 +38,12 @@ Choose a ZIP below. The tool names link to setup instructions and test notes in 
 | Tool and instructions | Requirements and notes | ZIP |
 |---|---|---|
 | [MVCI-HC](https://calme-tools.twinklingoriole4.chatgpt.site/mvci) | Set up J2534 for legacy Honda HDS PC 2.018.013.USE on Windows 10/11 x64. Requires your own HDS installation and device media. | [MVCI-HC-HDS218-Win10-11-x64-Public.zip](MVCI-HC-HDS218-Win10-11-x64-Public.zip?raw=1) |
+
+## Help test and develop USB98
+
+We welcome PC-98 driver packages for USB controllers **other than VIA VT6212L**. See the [UHCI](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via#contribute) and [OHCI](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci#contribute) calls for contributors. Test on real hardware and share a ZIP with the driver, source or patch, build and recovery steps, credits and redistribution terms. Include the PC model, DOS version, board, chip, PCI ID, devices tested and known issues. Omit personal data and files you cannot redistribute.
+
+Post a public download URL and a summary on the [public board](https://calme-tools.twinklingoriole4.chatgpt.site/feedback). Reports of unsuccessful tests are also welcome. Review, replies and inclusion are not guaranteed.
 
 ## Verify your download
 
