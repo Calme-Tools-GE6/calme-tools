@@ -8,7 +8,8 @@ Choose a ZIP below. The tool names link to setup instructions and test notes in 
 
 | Tool and instructions | Requirements and notes | ZIP |
 |---|---|---|
-| [USB95 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/usb95) | USB setup for Japanese Windows 95 OSR2.5 on PC compatibles. Requires host Python 3.10+ and [WINUSB v1.2 by ages2001](https://github.com/ages2001/WINUSB/releases/tag/v1.2) separately. Tested on virtual OHCI only. | [USB95-20261226.zip](USB95-20261226.zip?raw=1) |
+| [Win98SE USB Storage 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/win98se-usb) | Experimental USB storage setup for Japanese Windows 98 SE on PC compatibles. Internal filename USB98.EXE. Requires Python 3.10+ on the host and [WINUSB v1.2 by ages2001](https://github.com/ages2001/WINUSB/releases/tag/v1.2). Virtual xHCI only tested. Prepare PS/2 input and a full backup. | [Win98SE-USB-Storage-20261226.zip](Win98SE-USB-Storage-20261226.zip?raw=1) |
+| [USB95 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/usb95) | USB setup for Japanese Windows 95 OSR2.5 on PC compatibles. Requires host Python 3.10+ and [WINUSB v1.2 by ages2001](https://github.com/ages2001/WINUSB/releases/tag/v1.2). Tested on virtual OHCI only. | [USB95-20261226.zip](USB95-20261226.zip?raw=1) |
 | [DOOM95 GDI 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | GDI display fix for DOOM95 on Japanese Windows 95 OSR2.5. Requires your own game and WAD. Place only beside DOOM95.EXE. Never overwrite an existing DLL. | [DOOM95-GDI-20261226.zip](DOOM95-GDI-20261226.zip?raw=1) |
 | [DOOM95 GDI Source 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | Source and build instructions for the display DLL. Requires Windows, Python 3 and Zig 0.13.0. | [DOOM95-GDI-20261226-src.zip](DOOM95-GDI-20261226-src.zip?raw=1) |
 | [Local Web Transfer 1.0](https://calme-tools.twinklingoriole4.chatgpt.site/local-web-transfer) | Send a file from Windows with .NET Framework 4.8+ to a browser on an old PC, phone or tablet on the same IPv4 subnet. Use a trusted LAN only. HTTP has no login or encryption. | [LocalWebTransfer-v1.0.zip](LocalWebTransfer-v1.0.zip?raw=1) |
@@ -47,6 +48,14 @@ Choose a ZIP below. The tool names link to setup instructions and test notes in 
 We welcome PC-98 driver packages for USB controllers **other than VIA VT6212L**. See the [UHCI](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via#contribute) and [OHCI](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci#contribute) calls for contributors. Test on real hardware and share a ZIP with the driver, source or patch, build and recovery steps, credits and redistribution terms. Include the PC model, DOS version, board, chip, PCI ID, devices tested and known issues. Omit personal data and files you cannot redistribute.
 
 Use GitHub Issues to [report hardware results](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-report.md) or [contribute a modified driver](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-port.md). Alternatively, post a public download URL and a summary on the [public board](https://calme-tools.twinklingoriole4.chatgpt.site/feedback). Reports of unsuccessful tests are also welcome. Review, replies and inclusion are not guaranteed.
+
+## Optional downloads · 2026-12-26
+
+[Win9x USB + WINUSB](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/offline-tools-20261226/Win9x-USB-Kits-20261226.zip) · [Offline tools](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/offline-tools-20261226/Calme-Offline-Tools-20261226.zip) · [SHA-256](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/offline-tools-20261226/SHA256SUMS.txt)
+
+The USB bundle includes both experimental setup kits and the original WINUSB v1.2 with source (GPL v3). The larger archive adds selected tools and host utilities. Read START-HERE.txt and each license. Windows, .NET and game data are excluded.
+
+[Python](https://www.python.org/downloads/windows/) · [Node.js](https://nodejs.org/en/download) · [.NET Framework](https://dotnet.microsoft.com/download/dotnet-framework) · [7-Zip](https://www.7-zip.org/download.html) · [NASM](https://www.nasm.us/) · [tkinterdnd2](https://pypi.org/project/tkinterdnd2/0.7.0/) · [Requirements by tool (Japanese)](https://calme-tools.twinklingoriole4.chatgpt.site/guide#requirements)
 
 ## Verify your download
 

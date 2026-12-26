@@ -8,7 +8,8 @@
 
 | ツール・使い方 | 用途・動作条件・注意点 | ZIP |
 |---|---|---|
-| [USB95 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/usb95) | 日本語版Windows 95 OSR2.5のPC/AT互換機向け。ホストにPython 3.10以降と[ages2001氏のWINUSB v1.2](https://github.com/ages2001/WINUSB/releases/tag/v1.2)が別途必要。仮想OHCIのみ確認、実機未確認。 | [USB95-20261226.zip](USB95-20261226.zip?raw=1) |
+| [Win98SE USB Storage 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/win98se-usb) | Win98SE USBストレージ導入キット（開発版）。日本語版Windows 98 SEのPC/AT互換機向け。内部名USB98.EXE。準備用PCにPython 3.10以降とages2001氏の[WINUSB v1.2](https://github.com/ages2001/WINUSB/releases/tag/v1.2)が必要。仮想xHCIのみ確認。要PS/2入力・全体バックアップ。 | [Win98SE-USB-Storage-20261226.zip](Win98SE-USB-Storage-20261226.zip?raw=1) |
+| [USB95 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/usb95) | 日本語版Windows 95 OSR2.5のPC/AT互換機向け。ホストにPython 3.10以降と[ages2001氏のWINUSB v1.2](https://github.com/ages2001/WINUSB/releases/tag/v1.2)が必要。仮想OHCIのみ確認、実機未確認。 | [USB95-20261226.zip](USB95-20261226.zip?raw=1) |
 | [DOOM95 GDI 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | 日本語版Windows 95 OSR2.5でNew Game後の表示を補うDLL。ゲーム本体とWADは別途必要。ゲームフォルダー専用、既存DLLの上書き禁止。 | [DOOM95-GDI-20261226.zip](DOOM95-GDI-20261226.zip?raw=1) |
 | [DOOM95 GDI Source 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | 描画互換DLLのソースとビルド方法。Windows、Python 3、Zig 0.13.0が必要。 | [DOOM95-GDI-20261226-src.zip](DOOM95-GDI-20261226-src.zip?raw=1) |
 | [Local Web Transfer 1.0](https://calme-tools.twinklingoriole4.chatgpt.site/local-web-transfer) | Windows＋.NET Framework 4.8以降から、同じIPv4サブネットの古いPCやスマホのブラウザーへ。認証・暗号化がないので信頼できるLAN限定。 | [LocalWebTransfer-v1.0.zip](LocalWebTransfer-v1.0.zip?raw=1) |
@@ -47,6 +48,14 @@
 GitHub Issuesで[動作報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-report.md)と[改造版の提供](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-port.md)を受け付けています。公開掲示板も引き続き利用できます。
 
 VIA VT6212L以外のボードでドライバを開発・検証し、配布用ZIPにまとめてくださる方を募集しています。[UHCI向け](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via#contribute)・[OHCI向け](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci#contribute)の募集内容をご覧ください。ドライバ、ソースか差分、導入・復旧手順、機種・PCI ID・試験結果、原作者表記と再配布条件を添え、Issueまたは[公開掲示板](https://calme-tools.twinklingoriole4.chatgpt.site/feedback)で公開先URLをお知らせください。個人情報や再配布できないファイルは含めないでください。動作しなかった場合の報告も歓迎します。確認・返信・掲載は保証しません。
+
+## 同梱版と必要なソフト（2026年12月26日）
+
+[Win9x USB + WINUSB](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/offline-tools-20261226/Win9x-USB-Kits-20261226.zip) · [Offline tools](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/offline-tools-20261226/Calme-Offline-Tools-20261226.zip) · [SHA-256](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/offline-tools-20261226/SHA256SUMS.txt)
+
+USB版には開発版2本とWINUSB v1.2原本（GPL v3、ソース入り）、オフライン版にはさらに一部のツールと準備用ソフトを収録しました。START-HERE.txtと個別のライセンスを確認してください。Windows、.NET、ゲームデータは含みません。
+
+[Python](https://www.python.org/downloads/windows/) · [Node.js](https://nodejs.org/en/download) · [.NET Framework](https://dotnet.microsoft.com/download/dotnet-framework) · [7-Zip](https://www.7-zip.org/download.html) · [NASM](https://www.nasm.us/) · [tkinterdnd2](https://pypi.org/project/tkinterdnd2/0.7.0/) · [ツール別の入手先](https://calme-tools.twinklingoriole4.chatgpt.site/guide#requirements)
 
 ## ZIPの照合
 
