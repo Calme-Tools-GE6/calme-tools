@@ -8,7 +8,7 @@ Choose a ZIP below. The tool names link to setup instructions and test notes in 
 
 | Tool and instructions | Requirements and notes | ZIP |
 |---|---|---|
-| [Win98SE USB Storage 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/win98se-usb) | Experimental USB storage setup for Japanese Windows 98 SE on PC compatibles. Internal filename USB98.EXE. Requires Python 3.10+ on the host and [WINUSB v1.2 by ages2001](https://github.com/ages2001/WINUSB/releases/tag/v1.2). Virtual xHCI only tested. Prepare PS/2 input and a full backup. | [Win98SE-USB-Storage-20261226.zip](Win98SE-USB-Storage-20261226.zip?raw=1) |
+| [Win98SE USB Storage 2026-12-26 r2](https://calme-tools.twinklingoriole4.chatgpt.site/win98se-usb) | Experimental USB storage setup for Japanese Windows 98 SE on PC compatibles. Internal filename USB98.EXE. Requires Python 3.10+ on the host. For the WINUSB option, use [WINUSB v1.2 by ages2001](https://github.com/ages2001/WINUSB/releases/tag/v1.2). Virtual xHCI only tested. Prepare PS/2 input and a full backup. | [Win98SE-USB-Storage-20261226-r2.zip](Win98SE-USB-Storage-20261226-r2.zip?raw=1) |
 | [USB95 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/usb95) | USB setup for Japanese Windows 95 OSR2.5 on PC compatibles. Requires host Python 3.10+ and [WINUSB v1.2 by ages2001](https://github.com/ages2001/WINUSB/releases/tag/v1.2). Tested on virtual OHCI only. | [USB95-20261226.zip](USB95-20261226.zip?raw=1) |
 | [DOOM95 GDI 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | GDI display fix for DOOM95 on Japanese Windows 95 OSR2.5. Requires your own game and WAD. Place only beside DOOM95.EXE. Never overwrite an existing DLL. | [DOOM95-GDI-20261226.zip](DOOM95-GDI-20261226.zip?raw=1) |
 | [DOOM95 GDI Source 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | Source and build instructions for the display DLL. Requires Windows, Python 3 and Zig 0.13.0. | [DOOM95-GDI-20261226-src.zip](DOOM95-GDI-20261226-src.zip?raw=1) |
@@ -49,9 +49,13 @@ We welcome PC-98 driver packages for USB controllers **other than VIA VT6212L**.
 
 Use GitHub Issues to [report hardware results](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-report.md) or [contribute a modified driver](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-port.md). Alternatively, post a public download URL and a summary on the [public board](https://calme-tools.twinklingoriole4.chatgpt.site/feedback). Reports of unsuccessful tests are also welcome. Review, replies and inclusion are not guaranteed.
 
+## Windows 98 SE · choose one driver
+
+For legacy USB 1.1/2.0 storage on Japanese Windows 98 SE only, obtain [Maximus Decim NUSB 3.3 Japanese (archived EXE)](https://web.archive.org/web/20160717003013id_/http://www.technical-assistance.co.uk/drivers/nusb33j.exe) separately. Run `python -B make_usb.py nusb33j.exe nusb NUSB98` on the host. This checks the archived file and copies it with instructions. No automatic installation. OS operation untested. For VirtualBox xHCI choose WINUSB. Never stack the two. Back up first. NUSB is excluded from both bundles and does not support Windows 95.
+
 ## Optional downloads · 2026-12-26
 
-[Win9x USB + WINUSB](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/offline-tools-20261226/Win9x-USB-Kits-20261226.zip) · [Offline tools](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/offline-tools-20261226/Calme-Offline-Tools-20261226.zip) · [SHA-256](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/offline-tools-20261226/SHA256SUMS.txt)
+[Win9x USB + WINUSB](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/offline-tools-20261226-r2/Win9x-USB-Kits-20261226-r2.zip) · [Offline tools](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/offline-tools-20261226-r2/Calme-Offline-Tools-20261226-r2.zip) · [SHA-256](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/offline-tools-20261226-r2/SHA256SUMS.txt)
 
 The USB bundle includes both experimental setup kits and the original WINUSB v1.2 with source (GPL v3). The larger archive adds selected tools and host utilities. Read START-HERE.txt and each license. Windows, .NET and game data are excluded.
 
