@@ -8,6 +8,9 @@
 
 | ツール・使い方 | 用途・動作条件・注意点 | ZIP |
 |---|---|---|
+| [USB95 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/usb95) | 日本語版Windows 95 OSR2.5のPC/AT互換機向け。ホストにPython 3.10以降と[ages2001氏のWINUSB v1.2](https://github.com/ages2001/WINUSB/releases/tag/v1.2)が別途必要。仮想OHCIのみ確認、実機未確認。 | [USB95-20261226.zip](USB95-20261226.zip?raw=1) |
+| [DOOM95 GDI 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | 日本語版Windows 95 OSR2.5でNew Game後の表示を補うDLL。ゲーム本体とWADは別途必要。ゲームフォルダー専用、既存DLLの上書き禁止。 | [DOOM95-GDI-20261226.zip](DOOM95-GDI-20261226.zip?raw=1) |
+| [DOOM95 GDI Source 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | 描画互換DLLのソースとビルド方法。Windows、Python 3、Zig 0.13.0が必要。 | [DOOM95-GDI-20261226-src.zip](DOOM95-GDI-20261226-src.zip?raw=1) |
 | [Local Web Transfer 1.0](https://calme-tools.twinklingoriole4.chatgpt.site/local-web-transfer) | Windows＋.NET Framework 4.8以降から、同じIPv4サブネットの古いPCやスマホのブラウザーへ。認証・暗号化がないので信頼できるLAN限定。 | [LocalWebTransfer-v1.0.zip](LocalWebTransfer-v1.0.zip?raw=1) |
 | [KeyPort 2.1.0 x64](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | プレビュー版。純正ソフトが使えないキーボードのメールキーなどを再割り当て。共通版は .NET Framework 4.x Full が必要。 | [KeyPort-2.1.0-preview-win-x64.zip](KeyPort-2.1.0-preview-win-x64.zip?raw=1) |
 | [KeyPort 2.1.0 x86](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | プレビュー版。32ビットWindows用。XP Professional SP3で動作確認。 | [KeyPort-2.1.0-preview-win-x86.zip](KeyPort-2.1.0-preview-win-x86.zip?raw=1) |
@@ -56,6 +59,8 @@ Get-FileHash -Algorithm SHA256 .\PC98-Tools.zip
 ## 製作者・利用条件
 
 カルム · [@calme_ge6](https://x.com/calme_ge6)。掲示板への投稿は公開されます。製作者による閲覧・返信は保証しません。
+
+USB95の導入補助と設定生成処理、DOOM95描画互換DLLはカルムが作成しました。別途入手するages2001氏のWINUSBはGPL v3です。
 
 DOOM98はid Softwareのlinuxdoom-1.10をカルムが移植しました。エンジンはGPL v2（COPYING.TXT）、DOS/32AはLICENSE.D32に従います。This product uses DOS/32 Advanced DOS Extender technology.
 

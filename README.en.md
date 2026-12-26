@@ -8,6 +8,9 @@ Choose a ZIP below. The tool names link to setup instructions and test notes in 
 
 | Tool and instructions | Requirements and notes | ZIP |
 |---|---|---|
+| [USB95 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/usb95) | USB setup for Japanese Windows 95 OSR2.5 on PC compatibles. Requires host Python 3.10+ and [WINUSB v1.2 by ages2001](https://github.com/ages2001/WINUSB/releases/tag/v1.2) separately. Tested on virtual OHCI only. | [USB95-20261226.zip](USB95-20261226.zip?raw=1) |
+| [DOOM95 GDI 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | GDI display fix for DOOM95 on Japanese Windows 95 OSR2.5. Requires your own game and WAD. Place only beside DOOM95.EXE. Never overwrite an existing DLL. | [DOOM95-GDI-20261226.zip](DOOM95-GDI-20261226.zip?raw=1) |
+| [DOOM95 GDI Source 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | Source and build instructions for the display DLL. Requires Windows, Python 3 and Zig 0.13.0. | [DOOM95-GDI-20261226-src.zip](DOOM95-GDI-20261226-src.zip?raw=1) |
 | [Local Web Transfer 1.0](https://calme-tools.twinklingoriole4.chatgpt.site/local-web-transfer) | Send a file from Windows with .NET Framework 4.8+ to a browser on an old PC, phone or tablet on the same IPv4 subnet. Use a trusted LAN only. HTTP has no login or encryption. | [LocalWebTransfer-v1.0.zip](LocalWebTransfer-v1.0.zip?raw=1) |
 | [KeyPort 2.1.0 x64](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | Preview. Reassign hotkeys such as Mail when the original keyboard software is unavailable. Both standard builds require .NET Framework 4.x Full. | [KeyPort-2.1.0-preview-win-x64.zip](KeyPort-2.1.0-preview-win-x64.zip?raw=1) |
 | [KeyPort 2.1.0 x86](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | Preview for 32-bit Windows. Tested on XP Professional SP3. | [KeyPort-2.1.0-preview-win-x86.zip](KeyPort-2.1.0-preview-win-x86.zip?raw=1) |
@@ -56,6 +59,8 @@ Get-FileHash -Algorithm SHA256 .\PC98-Tools.zip
 ## Credits and terms
 
 Calme (カルム) · [@calme_ge6](https://x.com/calme_ge6). Feedback is public. Reading or replying to a report is not guaranteed.
+
+Calme wrote the USB95 installer and configuration generator and the DOOM95 GDI compatibility DLL. The separate WINUSB driver by ages2001 is covered by GPL v3.
 
 Calme ported id Software’s linuxdoom-1.10 to the PC-9821. The DOOM98 engine is covered by GPL v2 (COPYING.TXT). See LICENSE.D32 for DOS/32A. This product uses DOS/32 Advanced DOS Extender technology.
 
