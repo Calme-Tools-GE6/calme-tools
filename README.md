@@ -31,7 +31,9 @@
 | [DOOM98 0.2 alpha（旧版 / previous）](https://calme-tools.twinklingoriole4.chatgpt.site/doom98) | PC-9821向け非公式移植。実DOS、PEGC、XMS、別途シェアウェア版1.9のDOOM1.WADが必要。ソース同梱。 | [DOOM98-0.2-PC9821.zip](DOOM98-0.2-PC9821.zip?raw=1) |
 | [Disk Converter / FI98](https://calme-tools.twinklingoriole4.chatgpt.site/disk-converter) | WindowsでD88・FDIをIMGに変換。PC-98の内蔵FDDへの書き戻しは対象FDを初期化します。通常2HDで読み戻しエラーの記録あり。 | [PC98-Tools.zip](PC98-Tools.zip?raw=1) |
 | [Format2HD GUI](https://calme-tools.twinklingoriole4.chatgpt.site/format2hd) | Windows x86/x64と対応FDD用。D88・FDIは事前にIMGに変換。RAWでもファイル指定時は書き込むので注意。 | [Format2HD-GUI-20261213.zip](Format2HD-GUI-20261213.zip?raw=1) |
-| [PC98-Transfer / X95](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) | 98Bridge非公式拡張版のシリアル転送部分。Windows 11からPC-98のDOS・Windows 95へ直結。LAN試験版もシリアル接続必須。通常は Allow Win EXE をオフに。 | [98Bridge-Serial-Addons-20261224.zip](98Bridge-Serial-Addons-20261224.zip?raw=1) |
+| [PC98-Transfer / X95 2026-12-29](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) | 98Bridge非公式拡張版のシリアル転送部分。Windows 11からPC-98のDOS・Windows 95へ直結。LAN試験版もシリアル接続必須。通常は Allow Win EXE をオフに。 | [98Bridge-Serial-Addons-20261229.zip](98Bridge-Serial-Addons-20261229.zip?raw=1) |
+| [N16 / PC-9801-104 2026-12-29](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) | 任意追加・実験版。特定構成のXa7eでのみ試験。利用条件を確認した手持ちのNIBPNP.VXDが必要。ドライバー本体は含みません。 | [PC9801-104-Win95-N16-20261229.zip](PC9801-104-Win95-N16-20261229.zip?raw=1) |
+| [DOS AGENT CRC32 2026-12-29](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) | 実DOS側のサイズとCRC32をシリアルで照合。必ず別フォルダーで使用。 | [DOS-AGENT-CRC32-20261229.zip](DOS-AGENT-CRC32-20261229.zip?raw=1) |
 | [Xa7e Windows](https://calme-tools.twinklingoriole4.chatgpt.site/xa7e-windows) | PC-9821 Xa7eでWindows 3.1 / 95導入後に画面やLANを設定。 | [PC98-Windows-Config-20261213.zip](PC98-Windows-Config-20261213.zip?raw=1) |
 | [PCIPROBE / PCIREP](https://calme-tools.twinklingoriole4.chatgpt.site/pci-probe) | DOSでPCI IDを調べ、USBカードの種類を確認。 | [PC98-Diagnostics-20261213.zip](PC98-Diagnostics-20261213.zip?raw=1) |
 | [USB98 VIA VT6212L](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via) | 開発版。Xa7e＋NEC MS-DOS 6.20でUSBメモリやデータCDを読み取り。 | [USB98-Xa7e-DOS62-20261213.zip](USB98-Xa7e-DOS62-20261213.zip?raw=1) |
@@ -48,6 +50,12 @@
 GitHub Issuesで[動作報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-report.md)と[改造版の提供](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-port.md)を受け付けています。公開掲示板も引き続き利用できます。
 
 VIA VT6212L以外のボードでドライバを開発・検証し、配布用ZIPにまとめてくださる方を募集しています。[UHCI向け](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via#contribute)・[OHCI向け](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci#contribute)の募集内容をご覧ください。ドライバ、ソースか差分、導入・復旧手順、機種・PCI ID・試験結果、原作者表記と再配布条件を添え、Issueまたは[公開掲示板](https://calme-tools.twinklingoriole4.chatgpt.site/feedback)で公開先URLをお知らせください。個人情報や再配布できないファイルは含めないでください。動作しなかった場合の報告も歓迎します。確認・返信・掲載は保証しません。
+
+## PC-98の転送と照合（2026年12月29日）
+
+- [PC98-Transfer / X95](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge#lan29) はWindows 11から最大1,460バイトずつ20ms間隔で送信できます。12月24日版からは母艦側だけ更新してください。LANは初期値オフ。閉じた信頼できるLANでのみ使用してください。Xa7e＋N16の1台で計61 MiBの6件すべてが一致し、16 MiBを3回送った平均は67.14 KiB/s。TCPタイムアウト4回は自動復帰しました。逆方向の連続大容量転送は未確認です。
+- [N16生成キット](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge#n16) は通常の転送には不要です。Xa7e＋PC-9801-104（NEC8061）、I/O 0888h、IRQ12、D0000h～D1FFFh、Windows 95 4.00.950でのみ試験。日本語PC-98版OSR2用NIBPNP.VXD 4.00.951（43,037バイト）とWindows 11上のPython 3.10以降が必要です。以前の試作で停止や例外が発生しました。全体バックアップと復元用実DOSを用意してください。新規環境での手動交換や終了・再起動の反復は未検証です。
+- [DOS AGENT CRC32](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack#crc32) はカルムがPC98Bridgeの通常版とLAN版にFILE_CRC32を追加しました。Python 3.10以降と専用ケーブルを使用します。ネットワークドライバーとV4F3は含みません。12月24日版のDOSツール集・メモリ節約キットは変更なし。起動キットのAGENTを置き換えないでください。
 
 ## Windows 98 SE での使い分け
 
