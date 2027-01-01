@@ -9,7 +9,8 @@
 | ツール・使い方 | 用途・動作条件・注意点 | ZIP |
 |---|---|---|
 | [Win98SE USB Storage 2026-12-26 r2](https://calme-tools.twinklingoriole4.chatgpt.site/win98se-usb) | Win98SE USBストレージ導入キット（開発版）。日本語版Windows 98 SEのPC/AT互換機向け。内部名USB98.EXE。準備用PCにPython 3.10以降。WINUSB方式ではages2001氏の[WINUSB v1.2](https://github.com/ages2001/WINUSB/releases/tag/v1.2)が必要。仮想xHCIのみ確認。要PS/2入力・全体バックアップ。 | [Win98SE-USB-Storage-20261226-r2.zip](Win98SE-USB-Storage-20261226-r2.zip?raw=1) |
-| [USB95 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/usb95) | 日本語版Windows 95 OSR2.5のPC/AT互換機向け。ホストにPython 3.10以降と[ages2001氏のWINUSB v1.2](https://github.com/ages2001/WINUSB/releases/tag/v1.2)が必要。仮想OHCIのみ確認、実機未確認。 | [USB95-20261226.zip](USB95-20261226.zip?raw=1) |
+| [USB95 RO23 · PC-9821 Xa7e 2027-01-01](https://calme-tools.twinklingoriole4.chatgpt.site/usb95-ro23) | 読み取り専用試験版。日本語Windows 95、VIA VT6212Lの指定PCI構成限定。実機未検証。旧版で本体CFへのコピー中に停止。予備CFと復元可能な実DOSが必要。 | [USB95-PC9821-Xa7e-RO23-20270101.zip](USB95-PC9821-Xa7e-RO23-20270101.zip?raw=1) |
+| [USB95 PC/AT 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/usb95) | 日本語版Windows 95 OSR2.5のPC/AT互換機向け。ホストにPython 3.10以降と[ages2001氏のWINUSB v1.2](https://github.com/ages2001/WINUSB/releases/tag/v1.2)が必要。仮想OHCIのみ確認、実機未確認。 | [USB95-20261226.zip](USB95-20261226.zip?raw=1) |
 | [DOOM95 GDI 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | 日本語版Windows 95 OSR2.5でNew Game後の表示を補うDLL。ゲーム本体とWADは別途必要。ゲームフォルダー専用、既存DLLの上書き禁止。 | [DOOM95-GDI-20261226.zip](DOOM95-GDI-20261226.zip?raw=1) |
 | [DOOM95 GDI Source 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | 描画互換DLLのソースとビルド方法。Windows、Python 3、Zig 0.13.0が必要。 | [DOOM95-GDI-20261226-src.zip](DOOM95-GDI-20261226-src.zip?raw=1) |
 | [Local Web Transfer 1.0](https://calme-tools.twinklingoriole4.chatgpt.site/local-web-transfer) | Windows＋.NET Framework 4.8以降から、同じIPv4サブネットの古いPCやスマホのブラウザーへ。認証・暗号化がないので信頼できるLAN限定。 | [LocalWebTransfer-v1.0.zip](LocalWebTransfer-v1.0.zip?raw=1) |
@@ -50,6 +51,10 @@
 GitHub Issuesで[動作報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-report.md)と[改造版の提供](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-port.md)を受け付けています。公開掲示板も引き続き利用できます。
 
 VIA VT6212L以外のボードでドライバを開発・検証し、配布用ZIPにまとめてくださる方を募集しています。[UHCI向け](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via#contribute)・[OHCI向け](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci#contribute)の募集内容をご覧ください。ドライバ、ソースか差分、導入・復旧手順、機種・PCI ID・試験結果、原作者表記と再配布条件を添え、Issueまたは[公開掲示板](https://calme-tools.twinklingoriole4.chatgpt.site/feedback)で公開先URLをお知らせください。個人情報や再配布できないファイルは含めないでください。動作しなかった場合の報告も歓迎します。確認・返信・掲載は保証しません。
+
+## USB95 RO23（2027年1月1日・試験版）
+
+[PCI条件と復元手順](https://calme-tools.twinklingoriole4.chatgpt.site/usb95-ro23)を先に確認してください。Xa7e＋VIA VT6212L専用。D:でFAT16メモリ、E:でISO 9660データCDを参照できます。USBマウスと書き込みは非対応です。旧版で本体CFへの約6 MBのコピー中に停止し、強制再起動後にファイルシステムの異常が見つかりました。読み取り専用でもコピー先は保護されません。予備環境で小さなファイルだけを試してください。RO23は模擬試験のみです。PC/AT版や他のUSBドライバーとは併用しないでください。Win16ランタイムの条件はNOTICE.mdとLICENSES/OPEN-WATCOM.txtを参照してください。
 
 ## PC-98の転送と照合（2026年12月29日）
 
