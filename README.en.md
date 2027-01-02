@@ -2,6 +2,8 @@
 
 [日本語](README.md) · **English** · [Distribution site](https://calme-tools.twinklingoriole4.chatgpt.site/) · [Public feedback board](https://calme-tools.twinklingoriole4.chatgpt.site/feedback)
 
+[RDP32 0.3 beta · USB and CD images with sources](https://calme-tools.twinklingoriole4.chatgpt.site/rdp32)
+
 Choose a ZIP below. The tool names link to setup instructions and test notes in Japanese. Most tools and bundled documents use Japanese. Check the required hardware and back up your data before use.
 
 ## Windows
@@ -51,6 +53,16 @@ Choose a ZIP below. The tool names link to setup instructions and test notes in 
 We welcome PC-98 driver packages for USB controllers **other than VIA VT6212L**. See the [UHCI](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via#contribute) and [OHCI](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci#contribute) calls for contributors. Test on real hardware and share a ZIP with the driver, source or patch, build and recovery steps, credits and redistribution terms. Include the PC model, DOS version, board, chip, PCI ID, devices tested and known issues. Omit personal data and files you cannot redistribute.
 
 Use GitHub Issues to [report hardware results](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-report.md) or [contribute a modified driver](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-port.md). Alternatively, post a public download URL and a summary on the [public board](https://calme-tools.twinklingoriole4.chatgpt.site/feedback). Reports of unsuccessful tests are also welcome. Review, replies and inclusion are not guaranteed.
+
+## [RDP32 0.3 beta · Linux for 32-bit PCs](https://calme-tools.twinklingoriole4.chatgpt.site/rdp32)
+
+Japanese remote desktop thin client for legacy BIOS and SSE2. No UEFI-only or Secure Boot support. Use a 2 GB or larger USB drive with [Rufus](https://rufus.ie/) in DD mode for persistence. A 650 MB CD-R works for a temporary session. Initial RDP setup downloads about 25 MB. At least 1 GB RAM recommended for RDP.
+
+**Writing USB media or installing to an internal disk erases the entire target.** Back up first and confirm the model and capacity. Saving the unlock key allows anyone holding the device to recover credentials. Boot, installation and standalone HDD boot tested on 512 MiB VMs. Physical hardware, Wi-Fi, Windows login and external displays remain untested.
+
+[USB ISO (1 GiB)](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/RDP32-0.3-x86.iso) · [CD ISO (512 MiB)](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/RDP32-0.3-CD-x86.iso) · [USB build source](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/RDP32-0.3-build.zip) · [CD build source](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/RDP32-0.3-CD-build.zip) · [Shared upstream sources](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/RDP32-0.3-upstream-sources.zip) · [License](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/LICENSE.txt) · [SHA-256](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/SHA256SUMS.txt) · [Windows helper for USB](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/RDP32-0.3-offline-tools.zip) · [Offline guide](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/index.html)
+
+[Release assets](https://github.com/Calme-Tools-GE6/calme-tools/releases/tag/rdp32-0.3-beta). Each ISO needs its edition-specific build ZIP and the shared upstream ZIP for corresponding source. Keep all nine files together for the offline guide. Calme adapted the Alpine Linux 3.25.1 x86 initial RAM disk and added a Japanese GUI and persistence. Independent scripts and GUI are MIT, the modified derived/init is GPL-2.0-only, and other components retain their own licenses.
 
 ## USB95 RO23 · 2027-01-01 prerelease
 
