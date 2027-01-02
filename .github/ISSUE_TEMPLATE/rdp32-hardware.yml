@@ -1,6 +1,6 @@
-name: "RDP32 実機動作報告 / Hardware report"
+name: "RDP32 実機・バグ報告 / Hardware and bugs"
 description: "起動だけの確認や、動かなかった場合も歓迎します。 / Working, partial and failed tests welcome."
-title: "[RDP32] 実機報告 / Hardware — "
+title: "[RDP32] 報告 / Report — "
 body:
   - type: markdown
     attributes:
@@ -9,6 +9,15 @@ body:
         This report is public. Add the model to the title. Use “unknown” when needed. Review and replies are not guaranteed.
         **記載しない情報 / Do not include**　氏名、ユーザー名、接続先、IP・MACアドレス、SSID、パスワード、合言葉、解除キー、製造番号。画面やログの添付前にも隠してください。
         Remove names, usernames, hostnames, addresses, SSIDs, secrets and serial numbers from text, screenshots and logs.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "報告の種類 / Report type"
+      options:
+        - "動作報告 / Compatibility"
+        - "バグ報告 / Bug"
+    validations:
+      required: true
   - type: input
     id: model
     attributes:
@@ -93,3 +102,8 @@ body:
     attributes:
       label: "補足・止まった箇所 / Notes and last working step"
       description: "接続先のOSと版、表示解像度、音声、外部画面、再接続、エラーなど。個人情報は除いてください。 / Remote OS version, resolution, audio, monitor, reconnection or redacted errors."
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "不具合の再現手順と結果 / Bug details"
+      description: "期待した動作、実際の動作、発生頻度をお知らせください。消去操作の再実行は不要です。 / Steps, expected and actual results, frequency. Do not repeat destructive operations."

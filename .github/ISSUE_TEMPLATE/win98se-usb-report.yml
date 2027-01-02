@@ -1,0 +1,79 @@
+name: "Win98SE USB Storage · 動作・バグ報告 / Report"
+description: "Win98SE USB Storage の成功・一部動作・不具合を報告 / Share working setups or bugs."
+title: "[Win98SE USB Storage] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **公開投稿 / Public report**　タイトルに結果や症状を一言追加してください。未確認は「不明」で構いません。危険な操作を繰り返す必要はありません。確認・返信は保証しません。
+        Add a short result to the title. Unknown details are fine. Do not repeat risky actions. Review and replies are not guaranteed.
+
+        氏名、ユーザー名、パスワード、キー、接続先、IP・MACアドレス、製造番号は画面やログからも除いてください。
+        Omit personal data, credentials, addresses, serial numbers and private files, including in screenshots and logs.
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "報告の種類 / Report type"
+      options:
+        - "動作報告 / Compatibility"
+        - "バグ報告 / Bug"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "ツールの版・配布日 / Version or release date"
+      description: "ZIP名でも可。 / The ZIP name is fine."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "PC/AT機または仮想機・Windows 98の版 / PC or VM and Windows build"
+    validations:
+      required: true
+  - type: dropdown
+    id: operation
+    attributes:
+      label: "確認した項目 / Feature tested"
+      options:
+        - "生成 / Preparation"
+        - "導入 / Setup"
+        - "認識 / Detection"
+        - "読み書き / I/O"
+        - "取り外し / Removal"
+        - "その他 / Other"
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: "WINUSBのpc・vboxまたはNUSBと版、コントローラー / Profile or NUSB, version and controller"
+  - type: input
+    id: details
+    attributes:
+      label: "USB機器・容量・形式と認識状態 / Device, capacity, format and detection"
+  - type: dropdown
+    id: result
+    attributes:
+      label: "結果 / Result"
+      options:
+        - "動作した / Working"
+        - "一部動作 / Partial"
+        - "動作しない / Failed"
+        - "未確認・その他 / Other"
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: "操作と実際の結果 / Steps and actual result"
+      description: "試した順序と、どこまで動いたかを書いてください。 / What did you try and how far did you get?"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "バグの場合 / For bugs"
+      description: "期待した動作、発生頻度、エラー表示、以前動いた版など。 / Expected result, frequency, redacted error and last working version."

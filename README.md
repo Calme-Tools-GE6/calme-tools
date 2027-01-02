@@ -10,53 +10,57 @@
 
 | ツール・使い方 | 用途・動作条件・注意点 | ZIP |
 |---|---|---|
-| [Win98SE USB Storage 2026-12-26 r2](https://calme-tools.twinklingoriole4.chatgpt.site/win98se-usb) | Win98SE USBストレージ導入キット（開発版）。日本語版Windows 98 SEのPC/AT互換機向け。内部名USB98.EXE。準備用PCにPython 3.10以降。WINUSB方式ではages2001氏の[WINUSB v1.2](https://github.com/ages2001/WINUSB/releases/tag/v1.2)が必要。仮想xHCIのみ確認。要PS/2入力・全体バックアップ。 | [Win98SE-USB-Storage-20261226-r2.zip](Win98SE-USB-Storage-20261226-r2.zip?raw=1) |
-| [USB95 RO23 · PC-9821 Xa7e 2027-01-01](https://calme-tools.twinklingoriole4.chatgpt.site/usb95-ro23) | 読み取り専用試験版。日本語Windows 95、VIA VT6212Lの指定PCI構成限定。実機未検証。旧版で本体CFへのコピー中に停止。予備CFと復元可能な実DOSが必要。 | [USB95-PC9821-Xa7e-RO23-20270101.zip](USB95-PC9821-Xa7e-RO23-20270101.zip?raw=1) |
-| [USB95 PC/AT 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/usb95) | 日本語版Windows 95 OSR2.5のPC/AT互換機向け。ホストにPython 3.10以降と[ages2001氏のWINUSB v1.2](https://github.com/ages2001/WINUSB/releases/tag/v1.2)が必要。仮想OHCIのみ確認、実機未確認。 | [USB95-20261226.zip](USB95-20261226.zip?raw=1) |
-| [DOOM95 GDI 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | 日本語版Windows 95 OSR2.5でNew Game後の表示を補うDLL。ゲーム本体とWADは別途必要。ゲームフォルダー専用、既存DLLの上書き禁止。 | [DOOM95-GDI-20261226.zip](DOOM95-GDI-20261226.zip?raw=1) |
-| [DOOM95 GDI Source 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) | 描画互換DLLのソースとビルド方法。Windows、Python 3、Zig 0.13.0が必要。 | [DOOM95-GDI-20261226-src.zip](DOOM95-GDI-20261226-src.zip?raw=1) |
-| [Local Web Transfer 1.0](https://calme-tools.twinklingoriole4.chatgpt.site/local-web-transfer) | Windows＋.NET Framework 4.8以降から、同じIPv4サブネットの古いPCやスマホのブラウザーへ。認証・暗号化がないので信頼できるLAN限定。 | [LocalWebTransfer-v1.0.zip](LocalWebTransfer-v1.0.zip?raw=1) |
-| [KeyPort 2.1.0 x64](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | プレビュー版。純正ソフトが使えないキーボードのメールキーなどを再割り当て。共通版は .NET Framework 4.x Full が必要。 | [KeyPort-2.1.0-preview-win-x64.zip](KeyPort-2.1.0-preview-win-x64.zip?raw=1) |
-| [KeyPort 2.1.0 x86](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | プレビュー版。32ビットWindows用。XP Professional SP3で動作確認。 | [KeyPort-2.1.0-preview-win-x86.zip](KeyPort-2.1.0-preview-win-x86.zip?raw=1) |
-| [KeyPort 2000 x86](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | Windows 2000専用プレビュー版。機能限定、全キーボード共通。.NET不要。 | [KeyPort-2000-preview-x86.zip](KeyPort-2000-preview-x86.zip?raw=1) |
-| [KeyPort 2.0.0 x64](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) | 旧版。更新前に keys.xml をバックアップ。 | [KeyPort-2.0.0-win-x64.zip](KeyPort-2.0.0-win-x64.zip?raw=1) |
-| [Codex Model Switcher 0.4.2](https://calme-tools.twinklingoriole4.chatgpt.site/switcher) | Windows 11 x64のCodexでOpenAIとLM Studioを切り替え。会話の送信先を確認し、モデル設定はPCの性能に合わせてください。 | [CodexModelSwitcher-0.4.2-windows-x64.zip](CodexModelSwitcher-0.4.2-windows-x64.zip?raw=1) |
-| [XPBench 1.3.1](https://calme-tools.twinklingoriole4.chatgpt.site/xpbench) | 開発版。Windows 11からXP SP3 32ビットの機器やドライバを調査。隔離LANまたはシリアル接続で使用。 | [XPBench-1.3.1-windows.zip](XPBench-1.3.1-windows.zip?raw=1) |
-| [XPBench 1.2.0](https://calme-tools.twinklingoriole4.chatgpt.site/xpbench) | 従来版も開発中。[1.2.0の手引き](https://calme-tools.twinklingoriole4.chatgpt.site/xpbench-guide) | [XPBench-1.2.0-windows.zip](XPBench-1.2.0-windows.zip?raw=1) |
+| [Win98SE USB Storage 2026-12-26 r2](https://calme-tools.twinklingoriole4.chatgpt.site/win98se-usb) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=win98se-usb-report.yml) | Win98SE USBストレージ導入キット（開発版）。日本語版Windows 98 SEのPC/AT互換機向け。内部名USB98.EXE。準備用PCにPython 3.10以降。WINUSB方式ではages2001氏の[WINUSB v1.2](https://github.com/ages2001/WINUSB/releases/tag/v1.2)が必要。仮想xHCIのみ確認。要PS/2入力・全体バックアップ。 | [Win98SE-USB-Storage-20261226-r2.zip](Win98SE-USB-Storage-20261226-r2.zip?raw=1) |
+| [USB95 RO23 · PC-9821 Xa7e 2027-01-01](https://calme-tools.twinklingoriole4.chatgpt.site/usb95-ro23) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb95-ro23-report.yml) | 読み取り専用試験版。日本語Windows 95、VIA VT6212Lの指定PCI構成限定。実機未検証。旧版で本体CFへのコピー中に停止。予備CFと復元可能な実DOSが必要。 | [USB95-PC9821-Xa7e-RO23-20270101.zip](USB95-PC9821-Xa7e-RO23-20270101.zip?raw=1) |
+| [USB95 PC/AT 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/usb95) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb95-report.yml) | 日本語版Windows 95 OSR2.5のPC/AT互換機向け。ホストにPython 3.10以降と[ages2001氏のWINUSB v1.2](https://github.com/ages2001/WINUSB/releases/tag/v1.2)が必要。仮想OHCIのみ確認、実機未確認。 | [USB95-20261226.zip](USB95-20261226.zip?raw=1) |
+| [DOOM95 GDI 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=doom95-gdi-report.yml) | 日本語版Windows 95 OSR2.5でNew Game後の表示を補うDLL。ゲーム本体とWADは別途必要。ゲームフォルダー専用、既存DLLの上書き禁止。 | [DOOM95-GDI-20261226.zip](DOOM95-GDI-20261226.zip?raw=1) |
+| [DOOM95 GDI Source 2026-12-26](https://calme-tools.twinklingoriole4.chatgpt.site/doom95-gdi) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=doom95-gdi-report.yml) | 描画互換DLLのソースとビルド方法。Windows、Python 3、Zig 0.13.0が必要。 | [DOOM95-GDI-20261226-src.zip](DOOM95-GDI-20261226-src.zip?raw=1) |
+| [Local Web Transfer 1.0](https://calme-tools.twinklingoriole4.chatgpt.site/local-web-transfer) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=local-web-transfer-report.yml) | Windows＋.NET Framework 4.8以降から、同じIPv4サブネットの古いPCやスマホのブラウザーへ。認証・暗号化がないので信頼できるLAN限定。 | [LocalWebTransfer-v1.0.zip](LocalWebTransfer-v1.0.zip?raw=1) |
+| [KeyPort 2.1.0 x64](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=keyport-report.yml) | プレビュー版。純正ソフトが使えないキーボードのメールキーなどを再割り当て。共通版は .NET Framework 4.x Full が必要。 | [KeyPort-2.1.0-preview-win-x64.zip](KeyPort-2.1.0-preview-win-x64.zip?raw=1) |
+| [KeyPort 2.1.0 x86](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=keyport-report.yml) | プレビュー版。32ビットWindows用。XP Professional SP3で動作確認。 | [KeyPort-2.1.0-preview-win-x86.zip](KeyPort-2.1.0-preview-win-x86.zip?raw=1) |
+| [KeyPort 2000 x86](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=keyport-report.yml) | Windows 2000専用プレビュー版。機能限定、全キーボード共通。.NET不要。 | [KeyPort-2000-preview-x86.zip](KeyPort-2000-preview-x86.zip?raw=1) |
+| [KeyPort 2.0.0 x64](https://calme-tools.twinklingoriole4.chatgpt.site/keyport) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=keyport-report.yml) | 旧版。更新前に keys.xml をバックアップ。 | [KeyPort-2.0.0-win-x64.zip](KeyPort-2.0.0-win-x64.zip?raw=1) |
+| [Codex Model Switcher 0.4.2](https://calme-tools.twinklingoriole4.chatgpt.site/switcher) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=switcher-report.yml) | Windows 11 x64のCodexでOpenAIとLM Studioを切り替え。会話の送信先を確認し、モデル設定はPCの性能に合わせてください。 | [CodexModelSwitcher-0.4.2-windows-x64.zip](CodexModelSwitcher-0.4.2-windows-x64.zip?raw=1) |
+| [XPBench 1.3.1](https://calme-tools.twinklingoriole4.chatgpt.site/xpbench) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=xpbench-report.yml) | 開発版。Windows 11からXP SP3 32ビットの機器やドライバを調査。隔離LANまたはシリアル接続で使用。 | [XPBench-1.3.1-windows.zip](XPBench-1.3.1-windows.zip?raw=1) |
+| [XPBench 1.2.0](https://calme-tools.twinklingoriole4.chatgpt.site/xpbench) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=xpbench-report.yml) | 従来版も開発中。[1.2.0の手引き](https://calme-tools.twinklingoriole4.chatgpt.site/xpbench-guide) | [XPBench-1.2.0-windows.zip](XPBench-1.2.0-windows.zip?raw=1) |
 
 ## PC-98・フロッピーディスク
 
 | ツール・使い方 | 用途・動作条件・注意点 | ZIP |
 |---|---|---|
-| [PC-98 DOS Pack 2026-12-24](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) | Xa7e向け。転送・メモリ節約・USB98・PCI診断を新規フォルダーへ展開しSTART-HERE.mdを参照。 | [PC98-DOS-Pack-20261224.zip](PC98-DOS-Pack-20261224.zip?raw=1) |
-| [DOS Memory Kit](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) | Xa7eのNEC版MS-DOS 6.20専用。次の1回だけ軽量起動。起動設定を退避し、LAN用設定と併用しないでください。 | [PC98-DOS-Memory-20261224.zip](PC98-DOS-Memory-20261224.zip?raw=1) |
-| [DOOM98 0.3 alpha](https://calme-tools.twinklingoriole4.chatgpt.site/doom98) | PC-9821実DOS向け。IWAD選択・FM音源のMIDI再生に対応。ゲームデータは別途必要。DOSBox-Xで77マップを初期化。製品版データと実機は未確認。 | [DOOM98-0.3-PC9821.zip](DOOM98-0.3-PC9821.zip?raw=1) |
-| [DOOM98 0.2 alpha（旧版 / previous）](https://calme-tools.twinklingoriole4.chatgpt.site/doom98) | PC-9821向け非公式移植。実DOS、PEGC、XMS、別途シェアウェア版1.9のDOOM1.WADが必要。ソース同梱。 | [DOOM98-0.2-PC9821.zip](DOOM98-0.2-PC9821.zip?raw=1) |
-| [Disk Converter / FI98](https://calme-tools.twinklingoriole4.chatgpt.site/disk-converter) | WindowsでD88・FDIをIMGに変換。PC-98の内蔵FDDへの書き戻しは対象FDを初期化します。通常2HDで読み戻しエラーの記録あり。 | [PC98-Tools.zip](PC98-Tools.zip?raw=1) |
-| [Format2HD GUI](https://calme-tools.twinklingoriole4.chatgpt.site/format2hd) | Windows x86/x64と対応FDD用。D88・FDIは事前にIMGに変換。RAWでもファイル指定時は書き込むので注意。 | [Format2HD-GUI-20261213.zip](Format2HD-GUI-20261213.zip?raw=1) |
-| [PC98-Transfer / X95 2026-12-29](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) | 98Bridge非公式拡張版のシリアル転送部分。Windows 11からPC-98のDOS・Windows 95へ直結。LAN試験版もシリアル接続必須。通常は Allow Win EXE をオフに。 | [98Bridge-Serial-Addons-20261229.zip](98Bridge-Serial-Addons-20261229.zip?raw=1) |
-| [N16 / PC-9801-104 2026-12-29](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) | 任意追加・実験版。特定構成のXa7eでのみ試験。利用条件を確認した手持ちのNIBPNP.VXDが必要。ドライバー本体は含みません。 | [PC9801-104-Win95-N16-20261229.zip](PC9801-104-Win95-N16-20261229.zip?raw=1) |
-| [DOS AGENT CRC32 2026-12-29](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) | 実DOS側のサイズとCRC32をシリアルで照合。必ず別フォルダーで使用。 | [DOS-AGENT-CRC32-20261229.zip](DOS-AGENT-CRC32-20261229.zip?raw=1) |
-| [Xa7e Windows](https://calme-tools.twinklingoriole4.chatgpt.site/xa7e-windows) | PC-9821 Xa7eでWindows 3.1 / 95導入後に画面やLANを設定。 | [PC98-Windows-Config-20261213.zip](PC98-Windows-Config-20261213.zip?raw=1) |
-| [PCIPROBE / PCIREP](https://calme-tools.twinklingoriole4.chatgpt.site/pci-probe) | DOSでPCI IDを調べ、USBカードの種類を確認。 | [PC98-Diagnostics-20261213.zip](PC98-Diagnostics-20261213.zip?raw=1) |
-| [USB98 VIA VT6212L](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via) | 開発版。Xa7e＋NEC MS-DOS 6.20でUSBメモリやデータCDを読み取り。 | [USB98-Xa7e-DOS62-20261213.zip](USB98-Xa7e-DOS62-20261213.zip?raw=1) |
-| [USB98 NEC OHCI](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci) | 実験版。NEC MS-DOS 6.2、PCI ID 1033:0035向け。実機動作未確認。 | [USB98-OHCI-preview.zip](USB98-OHCI-preview.zip?raw=1) |
+| [PC-98 DOS Pack 2026-12-24](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=dos-pack-report.yml) | Xa7e向け。転送・メモリ節約・USB98・PCI診断を新規フォルダーへ展開しSTART-HERE.mdを参照。 | [PC98-DOS-Pack-20261224.zip](PC98-DOS-Pack-20261224.zip?raw=1) |
+| [DOS Memory Kit](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=dos-memory-report.yml) | Xa7eのNEC版MS-DOS 6.20専用。次の1回だけ軽量起動。起動設定を退避し、LAN用設定と併用しないでください。 | [PC98-DOS-Memory-20261224.zip](PC98-DOS-Memory-20261224.zip?raw=1) |
+| [DOOM98 0.3 alpha](https://calme-tools.twinklingoriole4.chatgpt.site/doom98) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=doom98-report.yml) | PC-9821実DOS向け。IWAD選択・FM音源のMIDI再生に対応。ゲームデータは別途必要。DOSBox-Xで77マップを初期化。製品版データと実機は未確認。 | [DOOM98-0.3-PC9821.zip](DOOM98-0.3-PC9821.zip?raw=1) |
+| [DOOM98 0.2 alpha（旧版 / previous）](https://calme-tools.twinklingoriole4.chatgpt.site/doom98) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=doom98-report.yml) | PC-9821向け非公式移植。実DOS、PEGC、XMS、別途シェアウェア版1.9のDOOM1.WADが必要。ソース同梱。 | [DOOM98-0.2-PC9821.zip](DOOM98-0.2-PC9821.zip?raw=1) |
+| [Disk Converter / FI98](https://calme-tools.twinklingoriole4.chatgpt.site/disk-converter) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=disk-converter-report.yml) | WindowsでD88・FDIをIMGに変換。PC-98の内蔵FDDへの書き戻しは対象FDを初期化します。通常2HDで読み戻しエラーの記録あり。 | [PC98-Tools.zip](PC98-Tools.zip?raw=1) |
+| [Format2HD GUI](https://calme-tools.twinklingoriole4.chatgpt.site/format2hd) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=format2hd-report.yml) | Windows x86/x64と対応FDD用。D88・FDIは事前にIMGに変換。RAWでもファイル指定時は書き込むので注意。 | [Format2HD-GUI-20261213.zip](Format2HD-GUI-20261213.zip?raw=1) |
+| [PC98-Transfer / X95 2026-12-29](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=98bridge-report.yml) | 98Bridge非公式拡張版のシリアル転送部分。Windows 11からPC-98のDOS・Windows 95へ直結。LAN試験版もシリアル接続必須。通常は Allow Win EXE をオフに。 | [98Bridge-Serial-Addons-20261229.zip](98Bridge-Serial-Addons-20261229.zip?raw=1) |
+| [N16 / PC-9801-104 2026-12-29](https://calme-tools.twinklingoriole4.chatgpt.site/98bridge) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=n16-report.yml) | 任意追加・実験版。特定構成のXa7eでのみ試験。利用条件を確認した手持ちのNIBPNP.VXDが必要。ドライバー本体は含みません。 | [PC9801-104-Win95-N16-20261229.zip](PC9801-104-Win95-N16-20261229.zip?raw=1) |
+| [DOS AGENT CRC32 2026-12-29](https://calme-tools.twinklingoriole4.chatgpt.site/dos-pack) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=dos-crc32-report.yml) | 実DOS側のサイズとCRC32をシリアルで照合。必ず別フォルダーで使用。 | [DOS-AGENT-CRC32-20261229.zip](DOS-AGENT-CRC32-20261229.zip?raw=1) |
+| [Xa7e Windows](https://calme-tools.twinklingoriole4.chatgpt.site/xa7e-windows) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=xa7e-windows-report.yml) | PC-9821 Xa7eでWindows 3.1 / 95導入後に画面やLANを設定。 | [PC98-Windows-Config-20261213.zip](PC98-Windows-Config-20261213.zip?raw=1) |
+| [PCIPROBE / PCIREP](https://calme-tools.twinklingoriole4.chatgpt.site/pci-probe) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=pci-probe-report.yml) | DOSでPCI IDを調べ、USBカードの種類を確認。 | [PC98-Diagnostics-20261213.zip](PC98-Diagnostics-20261213.zip?raw=1) |
+| [USB98 VIA VT6212L](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-via-report.yml) | 開発版。Xa7e＋NEC MS-DOS 6.20でUSBメモリやデータCDを読み取り。 | [USB98-Xa7e-DOS62-20261213.zip](USB98-Xa7e-DOS62-20261213.zip?raw=1) |
+| [USB98 NEC OHCI](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-ohci-report.yml) | 実験版。NEC MS-DOS 6.2、PCI ID 1033:0035向け。実機動作未確認。 | [USB98-OHCI-preview.zip](USB98-OHCI-preview.zip?raw=1) |
 
 ## 車両診断ソフトの設定
 
 | ツール・使い方 | 用途・動作条件・注意点 | ZIP |
 |---|---|---|
-| [MVCI-HC](https://calme-tools.twinklingoriole4.chatgpt.site/mvci) | Windows 10 / 11 x64で旧Honda HDS PC 2.018.013.USEのJ2534接続先を設定。HDS本体と機器付属メディアは別途必要。 | [MVCI-HC-HDS218-Win10-11-x64-Public.zip](MVCI-HC-HDS218-Win10-11-x64-Public.zip?raw=1) |
+| [MVCI-HC](https://calme-tools.twinklingoriole4.chatgpt.site/mvci) · [動作・バグ報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=mvci-report.yml) | Windows 10 / 11 x64で旧Honda HDS PC 2.018.013.USEのJ2534接続先を設定。HDS本体と機器付属メディアは別途必要。 | [MVCI-HC-HDS218-Win10-11-x64-Public.zip](MVCI-HC-HDS218-Win10-11-x64-Public.zip?raw=1) |
+
+## 動作報告とバグ報告
+
+一覧の各ツール名の横にある「動作・バグ報告」から専用フォームを開けます。成功例も歓迎します。投稿は公開されます。個人情報、認証情報、接続先は伏せてください。危険な操作の再現は不要です。確認や返信は保証できません。[フォーム一覧・公開掲示板](https://calme-tools.twinklingoriole4.chatgpt.site/feedback#github-forms)
 
 ## USB98の開発・実機テストにご協力ください
 
-GitHub Issuesで[動作報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-report.md)と[改造版の提供](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-port.md)を受け付けています。公開掲示板も引き続き利用できます。
+GitHub Issuesで[VIA版の報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-via-report.yml)・[OHCI版の報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-ohci-report.yml)と[改造版の提供](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=usb98-port.md)を受け付けています。公開掲示板も引き続き利用できます。
 
 VIA VT6212L以外のボードでドライバを開発・検証し、配布用ZIPにまとめてくださる方を募集しています。[UHCI向け](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-via#contribute)・[OHCI向け](https://calme-tools.twinklingoriole4.chatgpt.site/usb98-ohci#contribute)の募集内容をご覧ください。ドライバ、ソースか差分、導入・復旧手順、機種・PCI ID・試験結果、原作者表記と再配布条件を添え、Issueまたは[公開掲示板](https://calme-tools.twinklingoriole4.chatgpt.site/feedback)で公開先URLをお知らせください。個人情報や再配布できないファイルは含めないでください。動作しなかった場合の報告も歓迎します。確認・返信・掲載は保証しません。
 
 ## [RDP32 0.3 beta · 32ビットPC向けLinux](https://calme-tools.twinklingoriole4.chatgpt.site/rdp32)
 
-[GitHub Issuesで実機の動作を報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=rdp32-hardware.yml) ／ [ログイン不要の公開掲示板](https://calme-tools.twinklingoriole4.chatgpt.site/feedback?tool=rdp32)
+[GitHub Issuesで実機の動作・バグを報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=rdp32-hardware.yml) ／ [ログイン不要の公開掲示板](https://calme-tools.twinklingoriole4.chatgpt.site/feedback?tool=rdp32)
 
 起動だけの確認や、動かなかった場合も歓迎します。機種名・CPU・メモリ・RDP32の版・起動方法と結果・Wi-Fiの認識・RDP接続の可否をお知らせください。どちらも公開されます。接続先、認証情報、SSID、IP・MACアドレス、製造番号は載せないでください。確認や返信は保証しません。
 
