@@ -43,7 +43,8 @@ body:
     id: version
     attributes:
       label: "RDP32のバージョン / RDP32 version"
-      placeholder: "0.3 beta"
+      description: "0.3 beta は旧USB専用版とUSB・DVD兼用版のどちらかもお知らせください。 / For 0.3 beta specify USB-only, USB/DVD or CD."
+      placeholder: "0.3 beta USB/DVD"
     validations:
       required: true
   - type: dropdown
@@ -52,6 +53,7 @@ body:
       label: "起動方法 / Boot medium"
       options:
         - "USB"
+        - "DVD"
         - "CD"
         - "内蔵ディスク / Internal drive"
         - "その他 / Other"

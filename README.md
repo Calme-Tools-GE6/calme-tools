@@ -1,6 +1,6 @@
 # カルムのツール置き場
 
-[RDP32 0.3 beta · USB版・CD版のISOとソース](https://calme-tools.twinklingoriole4.chatgpt.site/rdp32)
+[RDP32 0.3 beta · USB・DVD兼用版とCD版のISO・ソース](https://calme-tools.twinklingoriole4.chatgpt.site/rdp32)
 
 **日本語** · [English](README.en.md) · [配布サイト](https://calme-tools.twinklingoriole4.chatgpt.site/) · [バグ報告・ご意見（公開掲示板）](https://calme-tools.twinklingoriole4.chatgpt.site/feedback)
 
@@ -64,13 +64,15 @@ VIA VT6212L以外のボードでドライバを開発・検証し、配布用ZIP
 
 起動だけの確認や、動かなかった場合も歓迎します。機種名・CPU・メモリ・RDP32の版・起動方法と結果・Wi-Fiの認識・RDP接続の可否をお知らせください。どちらも公開されます。接続先、認証情報、SSID、IP・MACアドレス、製造番号は載せないでください。確認や返信は保証しません。
 
-古いノートPCを日本語リモートデスクトップ端末にします。従来BIOSとSSE2対応CPU向け。UEFI専用機とSecure Bootには非対応です。設定を持ち歩く場合は2 GB以上のUSBを使い、[Rufus](https://rufus.ie/ja/)のDDイメージモードで書き込みます。650 MB以上のCD-Rで試す場合は終了時に設定が消えます。初回に接続機能を約25 MB取得します。RDPにはメモリ1 GB以上を推奨します。
+古いノートPCを日本語リモートデスクトップ端末にします。従来BIOSとSSE2対応CPU向け。UEFI専用機とSecure Bootには非対応です。設定を持ち歩く場合は2 GB以上のUSBを使い、[Rufus](https://rufus.ie/ja/)のDDイメージモードで書き込みます。DVD-RにはUSBと同じ1 GiBのISOを、650 MBまたは700 MBのCD-Rには別の512 MiBのISOをディスクイメージとして書き込みます。DVD・CD起動時の設定と追加機能は電源を切ると消えます。
 
-**USB作成や内蔵ディスクへのインストールで書き込み先の全データが消えます。** バックアップ後に型番と容量を確認してください。解除キーを保存すると端末を手にした人が資格情報を復元できます。512 MiBの仮想機で両版の起動、導入、HDD単独起動を確認。実機、Wi-Fi、Windowsへのログイン、外部画面は未確認です。
+**旧USB専用版と版番号・ファイル名が同じです。** 兼用ISOのSHA-256は `be690c21aa411735d44817afa8eac7aa346920c0fb5e4ed18fd58506bd8b9f62` です。対応するビルド用ZIPと照合表もこのリリースから取得してください。初回に接続機能を約25 MB取得します。RDPにはメモリ1 GB以上を推奨します。
 
-[USB版ISO（1 GiB）](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/RDP32-0.3-x86.iso) · [CD版ISO（512 MiB）](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/RDP32-0.3-CD-x86.iso) · [USB版ビルド用ソース](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/RDP32-0.3-build.zip) · [CD版ビルド用ソース](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/RDP32-0.3-CD-build.zip) · [共通上流ソース](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/RDP32-0.3-upstream-sources.zip) · [ライセンス](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/LICENSE.txt) · [SHA-256](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/SHA256SUMS.txt) · [USB用のWindows補助ツール](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/RDP32-0.3-offline-tools.zip) · [保存用HTML](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta/index.html)
+**USB作成や内蔵ディスクへのインストールで書き込み先の全データが消えます。** バックアップ後に型番と容量を確認してください。解除キーを保存すると端末を手にした人が資格情報を復元できます。512 MiBの仮想機でUSB・DVD・CDからの起動、導入、HDD単独起動を確認。実機、Wi-Fi、Windowsへのログイン、外部画面は未確認です。
 
-[GitHub Releases](https://github.com/Calme-Tools-GE6/calme-tools/releases/tag/rdp32-0.3-beta)で9点を公開。各ISOの対応ソースは版別ビルド用ZIPと共通上流ZIPの2点です。保存用HTMLは9点を同じ場所に置いて使います。Alpine Linux 3.25.1 x86を基にカルムが初期RAMディスクを変更し、日本語GUIと保存機能を追加しました。独自GUI・独立スクリプトはMIT、変更後のderived/init全体はGPL-2.0-only、その他は各構成要素の条件に従います。
+[USB・DVD兼用ISO（1 GiB）](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta-usb-dvd/RDP32-0.3-x86.iso) · [CD版ISO（512 MiB）](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta-usb-dvd/RDP32-0.3-CD-x86.iso) · [USB・DVD兼用版ビルド用ソース](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta-usb-dvd/RDP32-0.3-build.zip) · [CD版ビルド用ソース](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta-usb-dvd/RDP32-0.3-CD-build.zip) · [共通上流ソース](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta-usb-dvd/RDP32-0.3-upstream-sources.zip) · [ライセンス](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta-usb-dvd/LICENSE.txt) · [SHA-256](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta-usb-dvd/SHA256SUMS.txt) · [USB用のWindows補助ツール](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta-usb-dvd/RDP32-0.3-offline-tools.zip) · [保存用HTML](https://github.com/Calme-Tools-GE6/calme-tools/releases/download/rdp32-0.3-beta-usb-dvd/index.html)
+
+[GitHub Releases](https://github.com/Calme-Tools-GE6/calme-tools/releases/tag/rdp32-0.3-beta-usb-dvd)で9点を公開。各ISOの対応ソースは版別ビルド用ZIPと共通上流ZIPの2点です。保存用HTMLは9点を同じ場所に置いて使います。Alpine Linux 3.25.1 x86を基にカルムが初期RAMディスクを変更し、日本語GUIと保存機能を追加しました。独自GUI・独立スクリプトはMIT、変更後のderived/init全体はGPL-2.0-only、その他は各構成要素の条件に従います。
 
 ## USB95 RO23（2027年1月1日・試験版）
 
