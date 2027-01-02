@@ -1,0 +1,95 @@
+name: "RDP32 実機動作報告 / Hardware report"
+description: "起動だけの確認や、動かなかった場合も歓迎します。 / Working, partial and failed tests welcome."
+title: "[RDP32] 実機報告 / Hardware — "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **公開投稿です。** タイトル末尾に機種名を追加してください。未確認の項目は「未試験」、不明な仕様は「不明」で構いません。確認や返信は保証しません。
+        This report is public. Add the model to the title. Use “unknown” when needed. Review and replies are not guaranteed.
+        **記載しない情報 / Do not include**　氏名、ユーザー名、接続先、IP・MACアドレス、SSID、パスワード、合言葉、解除キー、製造番号。画面やログの添付前にも隠してください。
+        Remove names, usernames, hostnames, addresses, SSIDs, secrets and serial numbers from text, screenshots and logs.
+  - type: input
+    id: model
+    attributes:
+      label: "メーカー・機種名 / Manufacturer and model"
+      description: "型番まで分かればご記入ください。製造番号は不要です。 / Model number only, no serial number."
+    validations:
+      required: true
+  - type: input
+    id: cpu
+    attributes:
+      label: "CPU"
+      placeholder: "例 / Example: Pentium M 1.60 GHz"
+    validations:
+      required: true
+  - type: input
+    id: memory
+    attributes:
+      label: "搭載メモリ / Installed RAM"
+      placeholder: "例 / Example: 1 GB"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "RDP32のバージョン / RDP32 version"
+      placeholder: "0.3 beta"
+    validations:
+      required: true
+  - type: dropdown
+    id: medium
+    attributes:
+      label: "起動方法 / Boot medium"
+      options:
+        - "USB"
+        - "CD"
+        - "内蔵ディスク / Internal drive"
+        - "その他 / Other"
+    validations:
+      required: true
+  - type: dropdown
+    id: boot
+    attributes:
+      label: "起動結果 / Boot result"
+      options:
+        - "操作画面が開いた / GUI ready"
+        - "起動途中で停止 / Stalled during boot"
+        - "起動しない / Did not boot"
+        - "その他 / Other"
+    validations:
+      required: true
+  - type: dropdown
+    id: wifi
+    attributes:
+      label: "Wi-Fiの認識と接続 / Wi-Fi detection and connection"
+      options:
+        - "認識・接続できた / Detected and connected"
+        - "認識したが接続できない / Detected, connection failed"
+        - "認識のみ確認 / Detected, connection not tested"
+        - "認識しない / Not detected"
+        - "未搭載・未試験 / Not present or not tested"
+    validations:
+      required: true
+  - type: input
+    id: adapter
+    attributes:
+      label: "無線LANの型番と追加ファームウェア / Wi-Fi chipset and extra firmware"
+      description: "分かる範囲で。有線LAN・USB LANの結果も歓迎します。 / Wired or USB LAN results are also welcome."
+  - type: dropdown
+    id: rdp
+    attributes:
+      label: "RDP接続 / RDP connection"
+      options:
+        - "ログインして操作できた / Logged in and usable"
+        - "接続後に不具合あり / Connected with problems"
+        - "接続またはログイン失敗 / Connection or login failed"
+        - "接続機能の取得に失敗 / Component download failed"
+        - "未試験 / Not tested"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "補足・止まった箇所 / Notes and last working step"
+      description: "接続先のOSと版、表示解像度、音声、外部画面、再接続、エラーなど。個人情報は除いてください。 / Remote OS version, resolution, audio, monitor, reconnection or redacted errors."

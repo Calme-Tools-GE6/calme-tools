@@ -56,6 +56,10 @@ VIA VT6212L以外のボードでドライバを開発・検証し、配布用ZIP
 
 ## [RDP32 0.3 beta · 32ビットPC向けLinux](https://calme-tools.twinklingoriole4.chatgpt.site/rdp32)
 
+[GitHub Issuesで実機の動作を報告](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=rdp32-hardware.yml) ／ [ログイン不要の公開掲示板](https://calme-tools.twinklingoriole4.chatgpt.site/feedback?tool=rdp32)
+
+起動だけの確認や、動かなかった場合も歓迎します。機種名・CPU・メモリ・RDP32の版・起動方法と結果・Wi-Fiの認識・RDP接続の可否をお知らせください。どちらも公開されます。接続先、認証情報、SSID、IP・MACアドレス、製造番号は載せないでください。確認や返信は保証しません。
+
 古いノートPCを日本語リモートデスクトップ端末にします。従来BIOSとSSE2対応CPU向け。UEFI専用機とSecure Bootには非対応です。設定を持ち歩く場合は2 GB以上のUSBを使い、[Rufus](https://rufus.ie/ja/)のDDイメージモードで書き込みます。650 MB以上のCD-Rで試す場合は終了時に設定が消えます。初回に接続機能を約25 MB取得します。RDPにはメモリ1 GB以上を推奨します。
 
 **USB作成や内蔵ディスクへのインストールで書き込み先の全データが消えます。** バックアップ後に型番と容量を確認してください。解除キーを保存すると端末を手にした人が資格情報を復元できます。512 MiBの仮想機で両版の起動、導入、HDD単独起動を確認。実機、Wi-Fi、Windowsへのログイン、外部画面は未確認です。

@@ -56,6 +56,10 @@ Use GitHub Issues to [report hardware results](https://github.com/Calme-Tools-GE
 
 ## [RDP32 0.3 beta · Linux for 32-bit PCs](https://calme-tools.twinklingoriole4.chatgpt.site/rdp32)
 
+[Report RDP32 hardware results on GitHub](https://github.com/Calme-Tools-GE6/calme-tools/issues/new?template=rdp32-hardware.yml) · [Public board without a GitHub account](https://calme-tools.twinklingoriole4.chatgpt.site/feedback?tool=rdp32)
+
+Please share the PC model, CPU, RAM, RDP32 version, boot medium and result, Wi-Fi detection and RDP login result. Boot-only tests and failures are welcome. Both channels are public. Omit credentials, device identifiers, network names and addresses. Review and replies are not guaranteed.
+
 Japanese remote desktop thin client for legacy BIOS and SSE2. No UEFI-only or Secure Boot support. Use a 2 GB or larger USB drive with [Rufus](https://rufus.ie/) in DD mode for persistence. A 650 MB CD-R works for a temporary session. Initial RDP setup downloads about 25 MB. At least 1 GB RAM recommended for RDP.
 
 **Writing USB media or installing to an internal disk erases the entire target.** Back up first and confirm the model and capacity. Saving the unlock key allows anyone holding the device to recover credentials. Boot, installation and standalone HDD boot tested on 512 MiB VMs. Physical hardware, Wi-Fi, Windows login and external displays remain untested.
